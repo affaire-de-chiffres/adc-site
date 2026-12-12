@@ -218,6 +218,7 @@ body {
   overflow: hidden;
   background: var(--adc-encre);
   color: var(--adc-nuit-texte);
+  border-radius: 0 0 28px 28px;
 }
 .adc-hero__grille {
   position: relative;
@@ -327,79 +328,6 @@ body {
 @keyframes adc-monte {
   from { opacity: 0; transform: translateY(12px); }
   to   { opacity: 1; transform: none; }
-}
-
-/* ================================================================
-   PREUVES — rangée de faits + grille de logos à filets
-   ================================================================ */
-.adc-preuves {
-  padding: clamp(8px, 2vw, 24px) 0 clamp(40px, 5vw, 64px);
-  background: var(--adc-encre);
-  border-radius: 0 0 28px 28px;
-}
-/* Carrousel des logos : bande noire, défilement continu (pause au survol) */
-.adc-stack {
-  padding-top: 26px;
-  border-top: 1px solid var(--adc-nuit-ligne);
-  overflow: hidden;
-}
-.adc-stack__titre {
-  margin-bottom: 14px;
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--adc-blanc);
-}
-.adc-carrousel {
-  overflow: hidden;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-}
-.adc-carrousel__piste {
-  display: flex;
-  width: max-content;
-  animation: adc-defile 32s linear infinite;
-}
-.adc-carrousel:hover .adc-carrousel__piste { animation-play-state: paused; }
-.adc-carrousel__liste {
-  list-style: none;
-  display: flex;
-  align-items: center;
-  flex: none;
-  margin: 0;
-  padding: 0;
-}
-.adc-carrousel__liste li {
-  flex: none;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 72px;
-  padding: 0 clamp(24px, 3vw, 44px);
-}
-.adc-carrousel__liste img {
-  display: block;
-  height: 30px;
-  width: auto;
-  max-width: 140px;
-  object-fit: contain;
-  filter: grayscale(1);
-  opacity: 0.85;
-  transition: opacity 0.2s;
-}
-.adc-carrousel__liste img:hover { opacity: 1; }
-.adc-carrousel__liste img[data-logo="Dext"] { filter: grayscale(1) brightness(1.3); }
-.adc-carrousel__liste img[data-logo="Ramp"] { filter: invert(1); height: 26px; }
-.adc-carrousel__liste img[data-logo="Sage"] { height: 28px; }
-.adc-carrousel__liste img[data-logo="Odoo"] { height: 24px; }
-.adc-carrousel__liste img[data-logo="Xero"],
-.adc-carrousel__liste img[data-logo="QuickBooks"],
-.adc-carrousel__liste img[data-logo="Acomba"] { height: 44px; }
-@keyframes adc-defile { to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) {
-  .adc-carrousel__piste { animation: none; flex-wrap: wrap; width: auto; justify-content: center; }
-  .adc-carrousel__liste[aria-hidden="true"] { display: none; }
-  .adc-carrousel__liste { flex-wrap: wrap; justify-content: center; }
-  .adc-carrousel { -webkit-mask-image: none; mask-image: none; }
 }
 
 /* ================================================================
