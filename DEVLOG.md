@@ -6,6 +6,8 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ## 2026-12-12 — Session 7 : retouches de Charles (KISS)
 
+- **Pages par logiciel refaites** (demande de Charles) : même hero noir que l'accueil, avec une carte qui montre le logiciel relié au cabinet et le suivi du mois ; cartes de services avec icônes au trait (la première est propre au logiciel) ; section « Ce que nous vérifions » en onglets (clic et flèches du clavier) ; étapes ; questions fréquentes en accordéon (+ données structurées FAQPage) ; fin sur fond noir avec tuiles vers les autres logiciels ; apparition au défilement. Chaque page garde du contenu propre au logiciel (tâche, 3 points vérifiés, 1 question) pour ne pas tomber dans les « pages satellites » des règles anti-spam de Google.
+
 - **Pastilles retirées** : point ambre du hero, numéros encadrés 01-06 des sections, numéros 01-03 des services, puces des libellés, encadré des « Jour 1-7 », pastilles de garanties du forfait Complet, point des repères des sous-pages.
 - **Carrousel des logos rétabli** sur fond noir (le design v4 l'avait remplacé par une grille fixe) : défilement continu, pause au survol, liste fixe si l'utilisateur réduit les animations.
 - **Approche simplifiée** : retrait de la case « flux comptable » et des six petites cases ; il reste le titre et une carte avec l'appel à l'action.
