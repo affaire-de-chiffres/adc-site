@@ -318,6 +318,10 @@ body {
 .adc-grille img[data-logo="QuickBooks"], .adc-grille img[data-logo="Acomba"], .adc-grille img[data-logo="Xero"] { height: 36px; }
 .adc-grille img[data-logo="Odoo"] { height: 22px; }
 .adc-grille li span { font-size: 0.74rem; color: rgba(255, 255, 255, 0.5); }
+.adc-grille li a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; width: 100%; height: 100%; color: inherit; text-decoration: none; }
+.adc-grille li:has(a):hover { border-color: rgba(255, 255, 255, 0.3); }
+.footer-logiciels { margin: 0 0 18px; font-size: 0.82rem; color: rgba(255, 255, 255, 0.55); text-align: center; }
+.footer-logiciels a { color: rgba(255, 255, 255, 0.8); }
 @keyframes adc-monte-grille { to { transform: translateY(-50%); } }
 @media (prefers-reduced-motion: reduce) {
   .adc-grille__col { animation: none; }

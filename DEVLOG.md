@@ -20,6 +20,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **Libellé « Cabinet CPA familial · Montréal » du hero retiré** : pas caché, car du texte masqué pour le référencement va contre les règles anti-spam de Google ; « Montréal » reste dans le titre de la page, la meta description et le balisage LocalBusiness.
 - **Section Approche retirée au complet** (et son lien dans la navigation de l'accueil, de la FAQ et des articles).
 - **Apparition au défilement** plus marquée sur l'accueil (montée, fondu, léger flou) et en cascade entre éléments voisins ; désactivée si l'utilisateur réduit les animations.
+- **Référencement (ICP : PME du Québec de 5 à 25 employés qui utilisent QuickBooks Online, Acomba GO, Sage, Odoo ou Xero)** : titre, meta description, mots-clés et sous-titre du hero réorientés (FR et EN, aussi dans script.js) ; « Fondé en 2017 » retiré des métadonnées ; balisage `knowsAbout` et zone « Québec » ; cinq pages par logiciel (`comptable-*.html`, générées par `scripts/pages_logiciels.py`, balisage `Service`) ; tuiles du hero et pied de page liés à ces pages ; plan du site à jour (forfait-complet reste exclu, il est en noindex).
 - **Titre « CPA, CA » remplacé par « CPA »** partout (15 occurrences ; choix confirmé par Charles le 12 déc.) : la Loi sur les comptables professionnels agréés (art. 62) ne prévoyait les titres hérités que jusqu'au 16 mai 2022 ; le Code (art. 97) limite aux titres prévus par la Loi.
 
 ---

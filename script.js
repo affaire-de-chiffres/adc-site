@@ -26,20 +26,20 @@
 
   // Titres de page selon la langue
   var titresPage = {
-    fr: 'Affaire de Chiffres | CPA Montréal — Fiscalité, Comptabilité',
-    en: 'Affaire de Chiffres | CPA Montréal — Tax Planning, Bookkeeping'
+    fr: 'Comptable CPA pour PME au Québec | Affaire de Chiffres',
+    en: 'CPA Accountant for Quebec SMBs | Affaire de Chiffres'
   };
 
   // Meta descriptions selon la langue
   var metaDescriptions = {
-    fr: 'Cabinet CPA familial à Montréal : tenue de livres, planification fiscale et intégration technologique pour PME et sociétés du Québec. Fondé en 2017.',
-    en: 'Family-run CPA firm in Montréal: bookkeeping, tax planning and technology integration for Quebec SMBs and corporations. Founded in 2017.'
+    fr: 'Cabinet CPA pour les PME du Québec qui utilisent QuickBooks Online, Acomba GO, Sage, Odoo ou Xero : tenue de livres, TPS/TVQ, états financiers et fiscalité.',
+    en: 'CPA firm for Quebec SMBs using QuickBooks Online, Acomba GO, Sage, Odoo or Xero: bookkeeping, GST/QST, financial statements and tax.'
   };
 
   // Meta keywords selon la langue
   var metaKeywords = {
-    fr: 'CPA Montréal, comptable Montréal, fiscalité, tenue de livres, planification fiscale, intégration technologique, cabinet comptable Montérégie, Affaire de Chiffres',
-    en: 'CPA Montreal, accountant Montreal, tax planning, bookkeeping, technology integration, accounting firm, Affaire de Chiffres'
+    fr: 'comptable PME Québec, CPA Montréal, comptable QuickBooks Online, comptable Acomba GO, comptable Sage, comptable Odoo, comptable Xero, tenue de livres, TPS TVQ, Affaire de Chiffres',
+    en: 'Quebec SMB accountant, CPA Montreal, QuickBooks Online accountant, Acomba GO accountant, Sage accountant, Odoo accountant, Xero accountant, bookkeeping, Affaire de Chiffres'
   };
 
   // OG locales
