@@ -405,7 +405,7 @@ body {
 /* ================================================================
    SERVICES — tuiles éditoriales (titre serif, filet supérieur)
    ================================================================ */
-.adc-services { background: var(--adc-papier); padding-top: 0; }
+.adc-services { background: var(--adc-papier); }
 .adc-services__grille { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
 @media (min-width: 900px) { .adc-services__grille { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; } }
 
