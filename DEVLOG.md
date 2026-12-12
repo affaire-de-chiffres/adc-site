@@ -11,7 +11,10 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **Approche simplifiée** : retrait de la case « flux comptable » et des six petites cases ; il reste le titre et une carte avec l'appel à l'action.
 - **Services** : plus de taux horaires (350 $/h, 250 $/h) ; seul « À partir de 450 $/mois » reste.
 - **Boîte « Réserver un appel »** (bas d'écran) : texte et bouton plus grands.
-- **Hero** : la photo du fondateur fait place à un panneau de marque ADC (logo blanc, grille fine, halo ambre, orbites lentes). La photo reste dans « À propos ».
+- **Hero** sur fond noir (comme avant le v4), avec une carte sobre des logiciels de comptabilité infonuagique intégrés (QuickBooks Online, Acomba GO, Sage Comptabilité, Odoo, Xero) au lieu de la photo du fondateur. La photo reste dans « À propos ».
+- **Bandeau des faits et carrousel** en noir sur toute la largeur, dans la continuité du hero. Carrousel : Sage et Odoo ajoutés (icônes Simple Icons, CC0, recadrées), KNIME retiré ; « 7 » plateformes devient « 8 ».
+- **Approche** réécrite dans un ton factuel (Code de déontologie des CPA, art. 20 et 91) : « Un cabinet familial. Des outils comptables modernes. » et « Votre dossier est supervisé par un CPA. »
+- **Titre « CPA, CA » remplacé par « CPA »** partout (15 occurrences) : la Loi sur les comptables professionnels agréés (art. 62) ne prévoyait les titres hérités que jusqu'au 16 mai 2022 ; le Code (art. 97) limite aux titres prévus par la Loi.
 
 ---
 
