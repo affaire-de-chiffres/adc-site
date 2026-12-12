@@ -4,6 +4,17 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-12 — Session 7 : retouches de Charles (KISS)
+
+- **Pastilles retirées** : point ambre du hero, numéros encadrés 01-06 des sections, numéros 01-03 des services, puces des libellés, encadré des « Jour 1-7 », pastilles de garanties du forfait Complet, point des repères des sous-pages.
+- **Carrousel des logos rétabli** sur fond noir (le design v4 l'avait remplacé par une grille fixe) : défilement continu, pause au survol, liste fixe si l'utilisateur réduit les animations.
+- **Approche simplifiée** : retrait de la case « flux comptable » et des six petites cases ; il reste le titre et une carte avec l'appel à l'action.
+- **Services** : plus de taux horaires (350 $/h, 250 $/h) ; seul « À partir de 450 $/mois » reste.
+- **Boîte « Réserver un appel »** (bas d'écran) : texte et bouton plus grands.
+- **Hero** : la photo du fondateur fait place à un panneau de marque ADC (logo blanc, grille fine, halo ambre, orbites lentes). La photo reste dans « À propos ».
+
+---
+
 ## 2026-11-26 — Session 6 : design v4 (inspiré de ramp.com, lechiffre.ca, pwc.com/ca)
 
 Demande : revoir le design en s'inspirant de trois sites de référence (consultés par captures, puis retirés de la liste réseau).

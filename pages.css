@@ -68,7 +68,7 @@
   letter-spacing: 0;
 }
 
-/* Repère au-dessus du titre : libellé mono + point ambre (comme l'accueil) */
+/* Repère au-dessus du titre : libellé sobre, sans pastille (comme l'accueil) */
 .subpage-hero .eyebrow,
 .lp-hero .eyebrow,
 .aff-hero .eyebrow {
@@ -88,11 +88,7 @@
 }
 .subpage-hero .eyebrow::before,
 .lp-hero .eyebrow::before,
-.aff-hero .eyebrow::before {
-  width: 7px;
-  height: 7px;
-  background: var(--adc-ambre);
-}
+.aff-hero .eyebrow::before { content: none; }
 
 /* ---------- Bouton principal : même traitement que .adc-btn ---------- */
 .btn.btn-primaire,
@@ -211,11 +207,15 @@
 /* ================================================================
    FORFAIT COMPLET
    ================================================================ */
+/* Garanties en texte simple (sans pastilles) */
+.lp-trust-pills { gap: 8px 24px; }
 .lp-trust-pill {
-  background: var(--adc-blanc);
-  border-color: var(--adc-ligne);
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
   color: var(--adc-encre-2);
-  font-size: 0.8rem;
+  font-size: 0.86rem;
 }
 .lp-trust-pill svg { color: var(--adc-ambre-texte); }
 .lp-stats-bar { border-top-color: var(--adc-ligne); }
