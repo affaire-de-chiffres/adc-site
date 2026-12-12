@@ -14,7 +14,11 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **Hero** sur fond noir (comme avant le v4), avec une carte sobre des logiciels de comptabilité infonuagique intégrés (QuickBooks Online, Acomba GO, Sage Comptabilité, Odoo, Xero) au lieu de la photo du fondateur. La photo reste dans « À propos ».
 - **Bandeau des faits et carrousel** en noir sur toute la largeur, dans la continuité du hero. Carrousel : Sage et Odoo ajoutés (icônes Simple Icons, CC0, recadrées), KNIME retiré ; « 7 » plateformes devient « 8 ».
 - **Approche** réécrite dans un ton factuel (Code de déontologie des CPA, art. 20 et 91) : « Un cabinet familial. Des outils comptables modernes. » et « Votre dossier est supervisé par un CPA. »
-- **Titre « CPA, CA » remplacé par « CPA »** partout (15 occurrences) : la Loi sur les comptables professionnels agréés (art. 62) ne prévoyait les titres hérités que jusqu'au 16 mai 2022 ; le Code (art. 97) limite aux titres prévus par la Loi.
+- **Carte du hero** : grille de logos qui défile lentement (deux colonnes en sens inverse) avec « Nous nous connectons à vos logiciels et vous accompagnons à chaque étape ».
+- **Barre de faits retirée** (année de fondation, 20 ans +, 24 h, 8 plateformes) ainsi que « Depuis 2017 » du hero : jugée inutile et source de confusion.
+- **Section Approche retirée au complet** (et son lien dans la navigation de l'accueil, de la FAQ et des articles).
+- **Apparition au défilement** plus marquée sur l'accueil (montée, fondu, léger flou) et en cascade entre éléments voisins ; désactivée si l'utilisateur réduit les animations.
+- **Titre « CPA, CA » remplacé par « CPA »** partout (15 occurrences ; choix confirmé par Charles le 12 déc.) : la Loi sur les comptables professionnels agréés (art. 62) ne prévoyait les titres hérités que jusqu'au 16 mai 2022 ; le Code (art. 97) limite aux titres prévus par la Loi.
 
 ---
 

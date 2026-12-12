@@ -581,6 +581,15 @@
     var elements = document.querySelectorAll('.scroll-reveal');
     if (elements.length === 0) return;
 
+    // Cascade : chaque élément apparaît un peu après son voisin précédent
+    elements.forEach(function (el) {
+      var freres = Array.prototype.filter.call(el.parentElement.children, function (f) {
+        return f.classList.contains('scroll-reveal');
+      });
+      var rang = freres.indexOf(el);
+      if (rang > 0) el.style.setProperty('--delai', Math.min(rang * 0.12, 0.6) + 's');
+    });
+
     var options = {
       root: null,
       rootMargin: '0px',

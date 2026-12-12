@@ -81,11 +81,6 @@
       <!-- Liens de navigation au centre (menu mobile en overlay sur petits écrans) -->
       <ul class="nav-links" id="nav-links" role="menubar">
         <li role="none">
-          <a href="#approche" role="menuitem" aria-label="Approche">
-            <span data-lang="fr">Approche</span><span data-lang="en">Approach</span>
-          </a>
-        </li>
-        <li role="none">
           <a href="#services" role="menuitem" aria-label="Services">
             <span data-lang="fr">Services</span><span data-lang="en">Services</span>
           </a>
@@ -151,7 +146,7 @@
     <section id="accueil" class="adc-sec adc-hero" aria-label="Accueil">
       <div class="adc-wrap adc-hero__grille">
         <div class="adc-hero__texte">
-          <p class="adc-eyebrow adc-anim" style="--d:.05s"><span data-lang="fr">Cabinet CPA familial · Montréal · Depuis 2017</span><span data-lang="en">Family-run CPA firm · Montréal · Since 2017</span></p>
+          <p class="adc-eyebrow adc-anim" style="--d:.05s"><span data-lang="fr">Cabinet CPA familial · Montréal</span><span data-lang="en">Family-run CPA firm · Montréal</span></p>
           <!-- Titre principal (h1 unique pour le SEO) -->
           <h1 class="adc-hero__titre adc-anim" style="--d:.12s">
             <span data-lang="fr">L'attention d'un cabinet familial. <em>La puissance de la technologie.</em></span><span data-lang="en">The care of a family firm. <em>The power of technology.</em></span>
@@ -174,32 +169,48 @@
         <div class="adc-hero__visuel adc-anim" style="--d:.3s">
           <div class="adc-nuage">
             <p class="adc-nuage__titre"><span data-lang="fr">Comptabilité infonuagique</span><span data-lang="en">Cloud accounting</span></p>
-            <p class="adc-nuage__intro"><span data-lang="fr">Nous implantons et intégrons votre logiciel en ligne.</span><span data-lang="en">We implement and integrate your online software.</span></p>
-            <ul class="adc-nuage__liste">
-              <li><span>QuickBooks Online</span></li>
-              <li><span>Acomba GO</span></li>
-              <li><span>Sage Comptabilité</span></li>
-              <li><span>Odoo</span></li>
-              <li><span>Xero</span></li>
-            </ul>
-            <p class="adc-nuage__pied"><span data-lang="fr">Et vos outils connexes&nbsp;: Dext, Ramp, Microsoft Dynamics&nbsp;365.</span><span data-lang="en">And your connected tools: Dext, Ramp, Microsoft Dynamics 365.</span></p>
+            <p class="adc-nuage__intro"><span data-lang="fr">Nous nous connectons à vos logiciels et vous accompagnons à chaque étape.</span><span data-lang="en">We connect to your software and support you every step of the way.</span></p>
+            <div class="adc-grille">
+              <div class="adc-grille__col">
+                <ul>
+                  <li><img src="images/Carrousel/QuickBooks-greyscale.png" alt="" data-logo="QuickBooks" loading="lazy"><span>QuickBooks Online</span></li>
+                  <li><img src="images/Carrousel/sage.svg" alt="" data-logo="Sage" loading="lazy"><span>Sage</span></li>
+                  <li><img src="images/Carrousel/Xero-greyscale.png" alt="" data-logo="Xero" loading="lazy"><span>Xero</span></li>
+                  <li><img src="images/Carrousel/Dext-greyscale.png" alt="" data-logo="Dext" loading="lazy"><span>Dext</span></li>
+                </ul>
+                <ul aria-hidden="true">
+                  <li><img src="images/Carrousel/QuickBooks-greyscale.png" alt="" data-logo="QuickBooks" loading="lazy"><span>QuickBooks Online</span></li>
+                  <li><img src="images/Carrousel/sage.svg" alt="" data-logo="Sage" loading="lazy"><span>Sage</span></li>
+                  <li><img src="images/Carrousel/Xero-greyscale.png" alt="" data-logo="Xero" loading="lazy"><span>Xero</span></li>
+                  <li><img src="images/Carrousel/Dext-greyscale.png" alt="" data-logo="Dext" loading="lazy"><span>Dext</span></li>
+                </ul>
+              </div>
+              <div class="adc-grille__col adc-grille__col--inverse">
+                <ul>
+                  <li><img src="images/Carrousel/Acomba-greyscale.png" alt="" data-logo="Acomba" loading="lazy"><span>Acomba GO</span></li>
+                  <li><img src="images/Carrousel/odoo.svg" alt="" data-logo="Odoo" loading="lazy"><span>Odoo</span></li>
+                  <li><img src="images/Carrousel/ramp.png" alt="" data-logo="Ramp" loading="lazy"><span>Ramp</span></li>
+                  <li><img src="images/Carrousel/Microsoft%20Dynamics%20365-greyscale.png" alt="" data-logo="Microsoft Dynamics 365" loading="lazy"><span>Microsoft Dynamics 365</span></li>
+                </ul>
+                <ul aria-hidden="true">
+                  <li><img src="images/Carrousel/Acomba-greyscale.png" alt="" data-logo="Acomba" loading="lazy"><span>Acomba GO</span></li>
+                  <li><img src="images/Carrousel/odoo.svg" alt="" data-logo="Odoo" loading="lazy"><span>Odoo</span></li>
+                  <li><img src="images/Carrousel/ramp.png" alt="" data-logo="Ramp" loading="lazy"><span>Ramp</span></li>
+                  <li><img src="images/Carrousel/Microsoft%20Dynamics%20365-greyscale.png" alt="" data-logo="Microsoft Dynamics 365" loading="lazy"><span>Microsoft Dynamics 365</span></li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============================================
-         BANDEAU PREUVES — faits vérifiables + stack technologique
+         BANDEAU — carrousel des logiciels
          ============================================ -->
-    <section class="adc-preuves" aria-label="Le cabinet en bref">
+    <section class="adc-preuves" aria-label="Logiciels que nous maîtrisons">
       <div class="adc-wrap">
-        <dl class="adc-faits">
-          <div><dt>2017</dt><dd><span data-lang="fr">Année de fondation du cabinet</span><span data-lang="en">Year the firm was founded</span></dd></div>
-          <div><dt>20&nbsp;<span data-lang="fr">ans +</span><span data-lang="en">yrs +</span></dt><dd><span data-lang="fr">d'expérience du fondateur en finance d'entreprise</span><span data-lang="en">of founder experience in corporate finance</span></dd></div>
-          <div><dt>24&nbsp;h</dt><dd><span data-lang="fr">Délai de réponse maximal en jours ouvrables, prévu au contrat</span><span data-lang="en">Maximum response time on business days, set out in the contract</span></dd></div>
-          <div><dt>8</dt><dd><span data-lang="fr">plateformes comptables et de données maîtrisées</span><span data-lang="en">accounting and data platforms mastered</span></dd></div>
-        </dl>
-        <div class="adc-stack">
+        <div class="adc-stack scroll-reveal">
           <p class="adc-stack__titre"><span data-lang="fr">Le stack technologique que nous maîtrisons</span><span data-lang="en">The tech stack we master</span></p>
           <div class="adc-carrousel">
             <div class="adc-carrousel__piste">
@@ -226,29 +237,6 @@
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         APPROCHE — Familial + Technologique
-         ============================================ -->
-    <section id="approche" class="adc-sec adc-approche" aria-label="Notre approche">
-      <div class="adc-wrap">
-        <header class="adc-entete">
-          <p class="adc-eyebrow scroll-reveal"><span data-lang="fr">Notre approche</span><span data-lang="en">Our approach</span></p>
-          <h2 class="scroll-reveal"><span data-lang="fr">Un cabinet familial. <em>Des outils comptables modernes.</em></span><span data-lang="en">A family firm. <em>Modern accounting tools.</em></span></h2>
-          <p class="adc-entete__intro scroll-reveal"><span data-lang="fr">Nous offrons un service personnalisé et travaillons avec des logiciels de comptabilité infonuagique pour la tenue de vos livres et la préparation de vos déclarations.</span><span data-lang="en">We offer personalized service and work with cloud accounting software to keep your books and prepare your returns.</span></p>
-        </header>
-        <article class="adc-case scroll-reveal">
-          <div class="adc-case__texte">
-            <h3><span data-lang="fr">Votre dossier est supervisé <em>par un CPA.</em></span><span data-lang="en">Your file is supervised <em>by a CPA.</em></span></h3>
-            <p><span data-lang="fr">Luc Pilon, CPA, supervise chaque mandat. Il compte plus de 20 ans d'expérience en finance d'entreprise et en fiscalité.</span><span data-lang="en">Luc Pilon, CPA, supervises every engagement. He has more than 20 years of experience in corporate finance and tax.</span></p>
-          </div>
-          <div class="adc-case__pied">
-            <a href="https://outlook.office.com/book/ConsultationGratuite30Minutes@affairedechiffres.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" class="adc-btn " data-event="approche_cta_click"><span data-lang="fr">Réserver un appel de 30 minutes</span><span data-lang="en">Book a 30-minute call</span><svg class="adc-btn__arrow" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
-            <p class="adc-cta-note"><span data-lang="fr">Sans frais · Sans engagement</span><span data-lang="en">No charge · No commitment</span></p>
-          </div>
-        </article>
       </div>
     </section>
 
