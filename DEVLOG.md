@@ -17,6 +17,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **Carte du hero** : grille de logos qui défile lentement (deux colonnes en sens inverse) avec « Nous nous connectons à vos logiciels et vous accompagnons à chaque étape ».
 - **Barre de faits retirée** (année de fondation, 20 ans +, 24 h, 8 plateformes) ainsi que « Depuis 2017 » du hero : jugée inutile et source de confusion.
 - **Bande du carrousel de logos retirée** (devenue inutile avec la grille du hero) ; le hero reprend ses coins arrondis en bas.
+- **Libellé « Cabinet CPA familial · Montréal » du hero retiré** : pas caché, car du texte masqué pour le référencement va contre les règles anti-spam de Google ; « Montréal » reste dans le titre de la page, la meta description et le balisage LocalBusiness.
 - **Section Approche retirée au complet** (et son lien dans la navigation de l'accueil, de la FAQ et des articles).
 - **Apparition au défilement** plus marquée sur l'accueil (montée, fondu, léger flou) et en cascade entre éléments voisins ; désactivée si l'utilisateur réduit les animations.
 - **Titre « CPA, CA » remplacé par « CPA »** partout (15 occurrences ; choix confirmé par Charles le 12 déc.) : la Loi sur les comptables professionnels agréés (art. 62) ne prévoyait les titres hérités que jusqu'au 16 mai 2022 ; le Code (art. 97) limite aux titres prévus par la Loi.
