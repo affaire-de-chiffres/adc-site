@@ -548,18 +548,8 @@ body {
 }
 @media (min-width: 900px) { .adc-apropos__photo { position: sticky; top: calc(var(--hauteur-nav) + 32px); } }
 .adc-apropos__photo img { display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.06); }
-.adc-apropos__approche {
-  margin-top: 24px;
-  font-family: var(--adc-serif);
-  font-size: clamp(1.1rem, 1.5vw, 1.25rem);
-  line-height: 1.6;
-  color: var(--adc-encre);
-  max-width: 660px;
-}
 .adc-profil {
-  margin-top: 32px;
-  padding-top: 26px;
-  border-top: 1px solid var(--adc-ligne-forte);
+  margin-top: 24px;
   max-width: 660px;
 }
 .adc .adc-profil__nom { font-family: var(--adc-titre); font-weight: 500; font-size: 1.4rem; letter-spacing: -0.02em; }
