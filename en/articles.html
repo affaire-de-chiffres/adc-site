@@ -137,7 +137,7 @@
 
         <!-- Articles Grid — placeholder state -->
         <div class="articles-grille" id="articles-grille">
-
+          <!-- ARTICLES:DEBUT -->
           <div class="articles-vide">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="48" height="48" aria-hidden="true">
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
@@ -152,6 +152,7 @@
             </p>
           </div>
 
+          <!-- ARTICLES:FIN -->
         </div>
 
       </div>
@@ -251,7 +252,11 @@
       filtres[j].addEventListener('click', function () {
         for (var k = 0; k < filtres.length; k++) filtres[k].classList.remove('actif');
         this.classList.add('actif');
-        // Future: filter articles by data-filtre attribute
+        var f = this.getAttribute('data-filtre');
+        var cartes = document.querySelectorAll('.article-carte');
+        for (var c = 0; c < cartes.length; c++) {
+          cartes[c].hidden = f !== 'tous' && cartes[c].getAttribute('data-categorie') !== f;
+        }
       });
     }
 

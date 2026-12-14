@@ -535,3 +535,38 @@
   .lg-connexion__fil::after, .lg-connexion__mois li, .lg-panneau { animation: none; }
   .lg-carte, .lg-carte:hover { transition: none; transform: none; }
 }
+
+/* ================================================================
+   ARTICLES — cartes de la page Articles et pages d'article
+   (générées par scripts/articles.py)
+   ================================================================ */
+.article-carte {
+  display: block;
+  padding: 24px 0;
+  border-top: 1px solid var(--adc-ligne-forte);
+  color: var(--adc-encre);
+  text-decoration: none;
+  background: none;
+  border-radius: 0;
+  overflow: visible;
+}
+.article-carte:hover { transform: none; box-shadow: none; }
+.article-carte:hover .article-carte__titre { text-decoration: underline; text-underline-offset: 4px; }
+.article-carte:focus-visible { outline: 3px solid var(--adc-encre); outline-offset: 4px; }
+.article-carte__date { display: block; font-size: 0.875rem; color: var(--adc-encre-3); }
+.article-carte__titre {
+  margin: 6px 0 8px;
+  font-family: var(--adc-serif);
+  font-size: 1.375rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+.article-carte__resume { margin: 0; color: var(--adc-encre-2); line-height: 1.6; }
+.articles-langue { color: var(--adc-encre-3); }
+.article-corps { max-width: 720px; color: var(--adc-encre); line-height: 1.7; }
+.article-corps p, .article-corps ul { margin: 0 0 1.1em; }
+.article-corps ul { padding-left: 1.2em; }
+.article-corps li { margin-bottom: 0.4em; }
+.article-source, .article-mention { font-size: 0.9375rem; color: var(--adc-encre-2); }
+.article-source a, .article-corps > p:last-child a { color: var(--adc-encre); text-underline-offset: 3px; }
