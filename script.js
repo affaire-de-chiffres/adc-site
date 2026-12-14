@@ -57,12 +57,12 @@
   // Logos selon la langue (nav + favicon)
   var logosParLangue = {
     fr: {
-      nav: 'images/Logo_Rectangle_blanc_v1.png',
-      favicon: 'images/Logo_Carré_blanc_v1.png'
+      nav: '/images/Logo_Rectangle_blanc_v1.png',
+      favicon: '/images/Logo_Carré_blanc_v1.png'
     },
     en: {
-      nav: 'images/Logo_Rectangle_transparent_EN_v1.png',
-      favicon: 'images/Logo_Square_transparent_EN_v1.png'
+      nav: '/images/Logo_Rectangle_transparent_EN_v1.png',
+      favicon: '/images/Logo_Square_transparent_EN_v1.png'
     }
   };
 
@@ -120,8 +120,9 @@
       }
     }
 
-    // Mettre à jour le titre de la page (onglet du navigateur)
-    document.title = titresPage[langue] || titresPage.fr;
+    // Titre et balises SEO : page d'accueil seulement (les autres pages ont les leurs)
+    var estAccueil = !!document.getElementById('accueil');
+    if (estAccueil) document.title = titresPage[langue] || titresPage.fr;
 
     // Mettre à jour l'attribut lang sur <html> pour l'accessibilité
     document.documentElement.lang = langue;
@@ -159,28 +160,30 @@
       hamburger.setAttribute('aria-label', ariaHamburger[langue][etat]);
     }
 
-    // Mettre à jour les balises meta SEO
-    var metaDesc = document.getElementById('meta-description');
-    if (metaDesc) metaDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
+    // Mettre à jour les balises meta SEO (accueil seulement)
+    if (estAccueil) {
+      var metaDesc = document.getElementById('meta-description');
+      if (metaDesc) metaDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
 
-    var metaKw = document.getElementById('meta-keywords');
-    if (metaKw) metaKw.setAttribute('content', metaKeywords[langue] || metaKeywords.fr);
+      var metaKw = document.getElementById('meta-keywords');
+      if (metaKw) metaKw.setAttribute('content', metaKeywords[langue] || metaKeywords.fr);
 
-    // Mettre à jour les balises Open Graph et Twitter Card
-    var ogTitle = document.getElementById('og-title');
-    if (ogTitle) ogTitle.setAttribute('content', titresPage[langue] || titresPage.fr);
+      // Mettre à jour les balises Open Graph et Twitter Card
+      var ogTitle = document.getElementById('og-title');
+      if (ogTitle) ogTitle.setAttribute('content', titresPage[langue] || titresPage.fr);
 
-    var ogDesc = document.getElementById('og-description');
-    if (ogDesc) ogDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
+      var ogDesc = document.getElementById('og-description');
+      if (ogDesc) ogDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
 
-    var ogLocale = document.getElementById('og-locale');
-    if (ogLocale) ogLocale.setAttribute('content', ogLocales[langue] || ogLocales.fr);
+      var ogLocale = document.getElementById('og-locale');
+      if (ogLocale) ogLocale.setAttribute('content', ogLocales[langue] || ogLocales.fr);
 
-    var twTitle = document.getElementById('tw-title');
-    if (twTitle) twTitle.setAttribute('content', titresPage[langue] || titresPage.fr);
+      var twTitle = document.getElementById('tw-title');
+      if (twTitle) twTitle.setAttribute('content', titresPage[langue] || titresPage.fr);
 
-    var twDesc = document.getElementById('tw-description');
-    if (twDesc) twDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
+      var twDesc = document.getElementById('tw-description');
+      if (twDesc) twDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
+    }
 
     // Mettre à jour les alt text des images selon la langue
     var alts = altTextes[langue] || altTextes.fr;

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-page-langue="fr" data-autre-langue="en/faq.html">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,6 +12,10 @@
   <meta name="description" content="Foire aux questions — Affaire de Chiffres, cabinet CPA à Montréal. Réponses aux questions sur nos forfaits, l'implantation, la sécurité des données et la migration.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://affairedechiffres.com/faq.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://affairedechiffres.com/faq.html">
+  <link rel="alternate" hreflang="en-CA" href="https://affairedechiffres.com/en/faq.html">
+  <link rel="alternate" hreflang="x-default" href="https://affairedechiffres.com/faq.html">
+  <script src="langue-page.js"></script>
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Affaire de Chiffres">
@@ -530,8 +534,8 @@
     'use strict';
     var langueActive = 'fr';
     var logosParLangue = {
-      fr: { nav: 'images/Logo_Rectangle_blanc_v1.png', favicon: 'images/Logo_Carré_blanc_v1.png' },
-      en: { nav: 'images/Logo_Rectangle_transparent_EN_v1.png', favicon: 'images/Logo_Square_transparent_EN_v1.png' }
+      fr: { nav: '/images/Logo_Rectangle_blanc_v1.png', favicon: '/images/Logo_Carré_blanc_v1.png' },
+      en: { nav: '/images/Logo_Rectangle_transparent_EN_v1.png', favicon: '/images/Logo_Square_transparent_EN_v1.png' }
     };
     function appliquerLangue(langue) {
       langueActive = langue;
