@@ -11,7 +11,11 @@ Les pages gardent leurs textes FR et EN côte à côte (data-lang). Ce script :
 Relancer après toute modification d'une page listée dans PAGES.
 Référence : Google, « Gérer les sites multirégionaux et multilingues » (hreflang).
 """
+import datetime
+import html as html_mod
+import json
 import re
+import subprocess
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -87,6 +91,47 @@ def chemins_en(html):
     return re.sub(r'\b(href|src)="([^"]*)"', rempl, html)
 
 
+def texte(fragment):
+    """Texte visible d'un fragment HTML (balises retirées, entités décodées)."""
+    return re.sub(r"\s+", " ", html_mod.unescape(re.sub(r"<[^>]+>", " ", fragment))).strip()
+
+
+def donnees_en(html, page):
+    """Données structurées de la page anglaise : même contenu que le texte visible en anglais
+    (Google exige que le balisage FAQ corresponde aux questions affichées)."""
+    def rempl(m):
+        d = json.loads(m.group(2))
+        t = d.get("@type")
+        if t == "FAQPage":
+            paires = re.findall(r"<details\b[^>]*>\s*<summary\b[^>]*>(.*?)</summary>(.*?)</details>", html, re.S)
+            d["mainEntity"] = [{"@type": "Question", "name": texte(q),
+                                "acceptedAnswer": {"@type": "Answer", "text": texte(r)}} for q, r in paires]
+        elif t == "Service":
+            d["name"] = f"CPA accounting services for {LOGICIELS[page]} users"
+            d["serviceType"] = "Bookkeeping, GST/QST, financial statements and tax"
+            d["url"] = url(page, True)
+        elif t == "BreadcrumbList":
+            d["itemListElement"][0].update(name="Home", item=url("index.html", True))
+            d["itemListElement"][-1].update(name=f"{LOGICIELS.get(page, page)} accountant", item=url(page, True))
+        elif t == "WebSite":
+            d.update({"@id": url("index.html", True) + "#site", "inLanguage": "en-CA", "url": url("index.html", True)})
+        elif isinstance(t, list) and "AccountingService" in t:
+            d["description"] = PAGES[page][1]
+        return m.group(1) + "\n  " + json.dumps(d, ensure_ascii=False, indent=2).replace("\n", "\n  ") + "\n  " + m.group(3)
+    return re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', rempl, html, flags=re.S)
+
+
+def date_modif(chemin):
+    """Date de dernière modification réelle (git), ou aujourd'hui si le fichier diffère du dernier commit."""
+    rel = str(chemin.relative_to(RACINE))
+    sale = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", rel], cwd=RACINE).returncode != 0
+    connu = subprocess.run(["git", "ls-files", "--error-unmatch", rel], cwd=RACINE, capture_output=True).returncode == 0
+    if sale or not connu:
+        return datetime.date.today().isoformat()
+    return subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel], cwd=RACINE,
+                          capture_output=True, text=True).stdout.strip() or datetime.date.today().isoformat()
+
+
 def entete_langue(html, page, en):
     """hreflang + attributs de langue-page.js + chargement de langue-page.js."""
     html = re.sub(r'\n\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*">', "", html)
@@ -124,6 +169,7 @@ def generer(page):
     en = remplacer_meta(en, r'<link rel="canonical"[^>]*>', url(page, True))
     en = re.sub(r'<meta name="keywords"[^>]*>\n?', "", en)
     en = chemins_en(en)
+    en = donnees_en(en, page)
     en = en.replace("<!-- Page générée par scripts/pages_logiciels.py : modifier le script, pas ce fichier. -->",
                     "<!-- Page générée par scripts/generer_en.py : modifier la page française, puis relancer le script. -->")
     if "<!-- Page générée par scripts/generer_en.py" not in en:
@@ -140,14 +186,16 @@ def plan_du_site():
     for page in PAGES:
         prio = "1.0" if page == "index.html" else "0.9" if page in LOGICIELS else "0.6"
         for en in (False, True):
-            lignes += ["  <url>", f"    <loc>{url(page, en)}</loc>",
+            fichier = RACINE / ("en/" if en else "") / page
+            lignes += ["  <url>", f"    <loc>{url(page, en)}</loc>", f"    <lastmod>{date_modif(fichier)}</lastmod>",
                        f'    <xhtml:link rel="alternate" hreflang="fr-CA" href="{url(page)}"/>',
                        f'    <xhtml:link rel="alternate" hreflang="en-CA" href="{url(page, True)}"/>',
                        f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url(page)}"/>',
                        f"    <priority>{prio}</priority>", "  </url>"]
     # Articles publiés (scripts/articles.py) : français seulement, sans hreflang
     for art in sorted((RACINE / "articles").glob("*.html")):
-        lignes += ["  <url>", f"    <loc>{SITE}articles/{art.name}</loc>", "    <priority>0.5</priority>", "  </url>"]
+        lignes += ["  <url>", f"    <loc>{SITE}articles/{art.name}</loc>", f"    <lastmod>{date_modif(art)}</lastmod>",
+                   "    <priority>0.5</priority>", "  </url>"]
     lignes.append("</urlset>")
     (RACINE / "sitemap.xml").write_text("\n".join(lignes) + "\n", encoding="utf-8")
     print("sitemap.xml")

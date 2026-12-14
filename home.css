@@ -9,8 +9,7 @@
                        géométriques au trait, lien secondaire souligné.
      · pwc.com/ca    → titres de tuiles en serif sobre, petits libellés gras,
                        angles nets, ton éditorial.
-   Typo : Inter Tight (titres) · Source Serif 4 (titres de tuiles) ·
-          Inter (texte) · IBM Plex Mono (repères).
+   Typo : Inter Tight (titres) · Inter (texte). Deux polices seulement.
    Chargé après styles.css par toutes les pages ; les sous-pages ajoutent
    pages.css. Classes préfixées `adc-`.
    ================================================================ */
@@ -32,9 +31,9 @@
   --adc-nuit-texte:  rgba(255, 255, 255, 0.72);
 
   --adc-titre: 'Inter Tight', 'Inter', 'Helvetica Neue', Arial, sans-serif;
-  --adc-serif: 'Source Serif 4', 'Charter', 'Iowan Old Style', Georgia, serif;
+  --adc-serif: var(--adc-titre);   /* deux polices seulement (vitesse mobile) */
   --adc-sans:  'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
-  --adc-mono:  'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --adc-mono:  var(--adc-sans);
 
   --adc-rayon:    8px;
   --adc-rayon-lg: 12px;
@@ -339,19 +338,18 @@ body {
    ================================================================ */
 .adc-services { background: var(--adc-papier); }
 .adc-services__grille { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
-@media (min-width: 900px) { .adc-services__grille { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; } }
+@media (min-width: 900px) { .adc-services__grille { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
 
 .adc-service {
   display: flex;
   flex-direction: column;
-  padding-top: 20px;
-  border-top: 2px solid var(--adc-encre);
+  padding: clamp(24px, 2.6vw, 32px);
+  border-radius: var(--adc-rayon-lg);
+  background: #FEF5EC;                 /* orange ADC pâle, 3 intensités */
 }
-@media (min-width: 900px) {
-  .adc-service { padding: 20px 28px 0; border-left: 1px solid var(--adc-ligne); }
-  .adc-service:first-child { padding-left: 0; border-left: 0; }
-  .adc-service:last-child { padding-right: 0; }
-}
+.adc-service:nth-child(2) { background: #FCEEDF; }
+.adc-service:nth-child(3) { background: #F9E6D0; }
+.adc-service .adc-service__prix { border-top-color: rgba(154, 79, 7, 0.16); }
 .adc .adc-service h3 {
   font-family: var(--adc-serif);
   font-weight: 400;
@@ -494,19 +492,6 @@ body {
   color: #fff;
   text-underline-offset: 4px;
 }
-.adc-forfait__badge {
-  position: absolute;
-  top: 20px;
-  right: 18px;
-  padding: 3px 8px;
-  border-radius: 4px;
-  background: var(--adc-ambre);
-  color: var(--adc-encre);
-  font-family: var(--adc-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
 
 .adc-forfait--vedette { background: var(--adc-encre); border-color: var(--adc-encre); color: var(--adc-nuit-texte); }
 .adc .adc-forfait--vedette .adc-forfait__nom,
@@ -562,18 +547,8 @@ body {
 }
 @media (min-width: 900px) { .adc-apropos__photo { position: sticky; top: calc(var(--hauteur-nav) + 32px); } }
 .adc-apropos__photo img { display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.06); }
-.adc-apropos__approche {
-  margin-top: 24px;
-  font-family: var(--adc-serif);
-  font-size: clamp(1.1rem, 1.5vw, 1.25rem);
-  line-height: 1.6;
-  color: var(--adc-encre);
-  max-width: 660px;
-}
 .adc-profil {
-  margin-top: 32px;
-  padding-top: 26px;
-  border-top: 1px solid var(--adc-ligne-forte);
+  margin-top: 24px;
   max-width: 660px;
 }
 .adc .adc-profil__nom { font-family: var(--adc-titre); font-weight: 500; font-size: 1.4rem; letter-spacing: -0.02em; }
@@ -593,6 +568,35 @@ body {
   text-underline-offset: 5px;
 }
 .adc-profil__linkedin:hover { text-decoration-thickness: 2px; }
+
+/* ================================================================
+   QUESTIONS — objections fréquentes avant le CTA final (details natif, sans JS)
+   ================================================================ */
+.adc-questions { background: var(--adc-papier); padding-bottom: 0; }
+.adc-questions__grille { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(20px, 4vw, 64px); align-items: start; }
+@media (min-width: 940px) { .adc-questions__grille { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); } }
+.adc-questions h2 em { display: block; }
+.adc-questions__liste { border-top: 1px solid var(--adc-ligne-forte); }
+.adc-question { border-bottom: 1px solid var(--adc-ligne-forte); }
+.adc-question summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 44px;
+  padding: 18px 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--adc-titre);
+  font-weight: 500;
+  font-size: 1.08rem;
+  color: var(--adc-encre);
+}
+.adc-question summary::-webkit-details-marker { display: none; }
+.adc-question summary::after { content: "+"; font-size: 1.3rem; line-height: 1; color: var(--adc-encre-3); }
+.adc-question[open] summary::after { content: "\2212"; }
+.adc-question p { margin: -4px 0 20px; max-width: 620px; font-size: 0.97rem; line-height: 1.65; color: var(--adc-encre-2); }
+.adc-question a { color: inherit; text-underline-offset: 3px; }
 
 /* ================================================================
    CONTACT — reprise du CTA, centrée, avant le pied sombre
@@ -719,3 +723,37 @@ body {
   .js-enabled .adc .scroll-reveal { opacity: 1; transform: none; filter: none; transition: none; }
 }
 @media (min-width: 940px) { .adc-contact .adc-rdv { position: sticky; top: calc(var(--hauteur-nav) + 24px); } }
+
+/* ================================================================
+   RENDEZ-VOUS — page d'atterrissage des publicités (rendez-vous.html)
+   Sans menu : une seule action, réserver.
+   ================================================================ */
+.rv { background: var(--adc-papier); }
+.rv-hero { padding-top: clamp(24px, 3vw, 36px); }
+.rv-logo { display: block; width: 140px; height: auto; margin-bottom: clamp(32px, 5vw, 64px); }
+.rv-appel { background: var(--adc-papier); }
+.rv-appel h2 em, .rv-fin h2 em { display: block; }
+.rv-appel__liste { margin-top: 24px; max-width: 640px; font-size: 1.05rem; }
+.rv-reserver { background: var(--adc-papier-2); }
+.rv-calendrier {
+  margin-top: 24px;
+  padding: clamp(24px, 3vw, 40px);
+  background: var(--adc-blanc);
+  border: 1px solid var(--adc-ligne);
+  border-radius: var(--adc-rayon-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+.rv-calendrier p { color: var(--adc-encre-3); font-size: 0.95rem; }
+.rv-calendrier__onglet { font-size: 0.9rem; color: var(--adc-encre); text-underline-offset: 4px; }
+.rv-calendrier--ouvert { padding: 0 0 16px; overflow: hidden; }
+.rv-calendrier--ouvert .rv-calendrier__onglet { margin-left: 20px; }
+.rv-calendrier iframe { display: block; width: 100%; height: 1000px; border: 0; }
+.rv-questions { padding-bottom: var(--adc-py); }
+.rv-fin { background: var(--adc-encre); color: var(--adc-nuit-texte); text-align: center; }
+.adc .rv-fin h2 { color: var(--adc-blanc); margin-bottom: 28px; }
+.adc .rv-fin h2 em { color: rgba(255, 255, 255, 0.55); }
+.rv-pied { padding: 28px 0 40px; background: var(--adc-encre); color: rgba(255, 255, 255, 0.55); font-size: 0.82rem; line-height: 1.8; border-top: 1px solid var(--adc-nuit-ligne); }
+.rv-pied a { color: inherit; text-underline-offset: 3px; }

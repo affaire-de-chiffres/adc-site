@@ -19,12 +19,14 @@
   <meta property="og:title" content="Comptable CPA Sage pour PME au Québec | Affaire de Chiffres">
   <meta property="og:description" content="CPA pour les PME du Québec de 5 à 25 employés qui utilisent Sage : tenue de livres, TPS/TVQ, états financiers et fiscalité, directement dans votre fichier.">
   <meta property="og:url" content="https://affairedechiffres.com/comptable-sage.html">
-  <meta property="og:image" content="https://affairedechiffres.com/images/Bannière_Linked_In_ADC.png">
+  <meta property="og:image" content="https://affairedechiffres.com/images/og-affaire-de-chiffres.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="theme-color" content="#0E0E0C">
-  <link rel="icon" type="image/png" href="images/Logo_Carré_blanc_v1.png">
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="home.css">
   <link rel="stylesheet" href="pages.css">
@@ -37,8 +39,18 @@
     "url": "https://affairedechiffres.com/comptable-sage.html",
     "areaServed": { "@type": "AdministrativeArea", "name": "Québec" },
     "audience": { "@type": "BusinessAudience", "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 5, "maxValue": 25 } },
-    "provider": { "@type": ["AccountingService", "LocalBusiness"], "name": "Affaire de Chiffres", "url": "https://affairedechiffres.com/",
+    "provider": { "@type": ["AccountingService", "LocalBusiness"], "@id": "https://affairedechiffres.com/#cabinet", "name": "Affaire de Chiffres", "url": "https://affairedechiffres.com/",
       "address": { "@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA" } }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://affairedechiffres.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Comptable Sage", "item": "https://affairedechiffres.com/comptable-sage.html" }
+    ]
   }
   </script>
   <script type="application/ld+json">
@@ -52,7 +64,7 @@
 <body>
   <header class="nav-header" id="nav-header">
     <nav class="nav-container" role="navigation" aria-label="Navigation principale">
-      <a href="index.html" class="nav-logo"><img src="images/Logo_Rectangle_blanc_v1.png" alt="Logo Affaire de Chiffres" class="nav-logo-img" width="160" height="40"></a>
+      <a href="index.html" class="nav-logo"><img src="images/Logo_Rectangle_blanc_v1.webp" alt="Logo Affaire de Chiffres" class="nav-logo-img" width="160" height="40"></a>
       <ul class="nav-links" id="nav-links" role="menubar">
         <li role="none"><a href="index.html#services" role="menuitem"><span data-lang="fr">Services</span><span data-lang="en">Services</span></a></li>
         <li role="none"><a href="index.html#forfaits" role="menuitem"><span data-lang="fr">Forfaits</span><span data-lang="en">Pricing</span></a></li>
@@ -93,7 +105,7 @@
             <p class="adc-nuage__titre"><span data-lang="fr">Comptabilité infonuagique</span><span data-lang="en">Cloud accounting</span></p>
             <p class="adc-nuage__intro"><span data-lang="fr">Nous nous connectons à votre fichier Sage.</span><span data-lang="en">We connect to your Sage file.</span></p>
             <div class="lg-connexion__schema" aria-hidden="true">
-              <div class="lg-tuile"><img src="images/Carrousel/sage.svg" alt="" data-logo="Sage" loading="lazy"><span>Sage</span></div>
+              <div class="lg-tuile"><img src="images/Carrousel/sage.svg" alt="" data-logo="Sage"><span>Sage</span></div>
               <span class="lg-connexion__fil"></span>
               <div class="lg-tuile lg-tuile--adc"><img src="images/Logo_Carré_blanc_v1.png" alt=""><span>Affaire de Chiffres</span></div>
             </div>
@@ -248,10 +260,10 @@
         <div class="lg-fin__autres">
           <p class="scroll-reveal"><span data-lang="fr">Nous travaillons aussi avec</span><span data-lang="en">We also work with</span></p>
           <div class="lg-fin__tuiles">
-            <a class="lg-tuile scroll-reveal" href="comptable-quickbooks-online.html"><img src="images/Carrousel/QuickBooks-greyscale.png" alt="" data-logo="QuickBooks" loading="lazy"><span>QuickBooks Online</span></a>
-            <a class="lg-tuile scroll-reveal" href="comptable-acomba-go.html"><img src="images/Carrousel/Acomba-greyscale.png" alt="" data-logo="Acomba" loading="lazy"><span>Acomba GO</span></a>
+            <a class="lg-tuile scroll-reveal" href="comptable-quickbooks-online.html"><img src="images/Carrousel/QuickBooks-greyscale.webp" alt="" data-logo="QuickBooks" loading="lazy"><span>QuickBooks Online</span></a>
+            <a class="lg-tuile scroll-reveal" href="comptable-acomba-go.html"><img src="images/Carrousel/Acomba-greyscale.webp" alt="" data-logo="Acomba" loading="lazy"><span>Acomba GO</span></a>
             <a class="lg-tuile scroll-reveal" href="comptable-odoo.html"><img src="images/Carrousel/odoo.svg" alt="" data-logo="Odoo" loading="lazy"><span>Odoo</span></a>
-            <a class="lg-tuile scroll-reveal" href="comptable-xero.html"><img src="images/Carrousel/Xero-greyscale.png" alt="" data-logo="Xero" loading="lazy"><span>Xero</span></a>
+            <a class="lg-tuile scroll-reveal" href="comptable-xero.html"><img src="images/Carrousel/Xero-greyscale.webp" alt="" data-logo="Xero" loading="lazy"><span>Xero</span></a>
           </div>
         </div>
       </div>

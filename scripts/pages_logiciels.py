@@ -38,7 +38,7 @@ def b(fr, en):
 
 LOGICIELS = [
     {
-        "fichier": "comptable-quickbooks-online", "nom": "QuickBooks Online", "logo": "QuickBooks-greyscale.png", "cle": "QuickBooks",
+        "fichier": "comptable-quickbooks-online", "nom": "QuickBooks Online", "logo": "QuickBooks-greyscale.webp", "cle": "QuickBooks",
         "tache": (("Migration et nettoyage", "Migration and clean-up"),
                   ("Passage de QuickBooks Desktop ou d'un autre logiciel à QuickBooks Online, puis nettoyage des comptes et des soldes d'ouverture.",
                    "Moving from QuickBooks Desktop or other software to QuickBooks Online, then cleaning up accounts and opening balances.")),
@@ -58,7 +58,7 @@ LOGICIELS = [
                  "No. You invite us as your accountant from your file, with our own access. You can remove it at any time.")),
     },
     {
-        "fichier": "comptable-acomba-go", "nom": "Acomba GO", "logo": "Acomba-greyscale.png", "cle": "Acomba",
+        "fichier": "comptable-acomba-go", "nom": "Acomba GO", "logo": "Acomba-greyscale.webp", "cle": "Acomba",
         "tache": (("Passage à Acomba GO", "Moving to Acomba GO"),
                   ("Transfert des données d'Acomba en version bureau vers Acomba GO et mise en place du plan comptable.",
                    "Transfer of desktop Acomba data to Acomba GO and chart of accounts set-up.")),
@@ -118,7 +118,7 @@ LOGICIELS = [
                  "Yours. During the call, we look at which apps are installed and how your books are kept in them.")),
     },
     {
-        "fichier": "comptable-xero", "nom": "Xero", "logo": "Xero-greyscale.png", "cle": "Xero",
+        "fichier": "comptable-xero", "nom": "Xero", "logo": "Xero-greyscale.webp", "cle": "Xero",
         "tache": (("Flux bancaires et applications", "Bank feeds and apps"),
                   ("Connexion des flux bancaires et des applications reliées à Xero, comme Dext pour la saisie des factures.",
                    "Connection of bank feeds and apps linked to Xero, such as Dext for bill capture.")),
@@ -166,7 +166,8 @@ ETAPES = [
 
 
 def tuile(l, courant=False, lien=True):
-    img = f'<img src="images/Carrousel/{l["logo"]}" alt="" data-logo="{l["cle"]}" loading="lazy">'
+    paresseux = ' loading="lazy"' if lien else ""  # tuile du hero : chargée tout de suite (LCP)
+    img = f'<img src="images/Carrousel/{l["logo"]}" alt="" data-logo="{l["cle"]}"{paresseux}>'
     contenu = f'{img}<span>{l["nom"]}</span>'
     if not lien:
         return f'<div class="lg-tuile">{contenu}</div>'
@@ -239,12 +240,14 @@ def page(l):
   <meta property="og:title" content="{titre_fr}">
   <meta property="og:description" content="{desc_fr}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{SITE}images/Bannière_Linked_In_ADC.png">
+  <meta property="og:image" content="{SITE}images/og-affaire-de-chiffres.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="theme-color" content="#0E0E0C">
-  <link rel="icon" type="image/png" href="images/Logo_Carré_blanc_v1.png">
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="home.css">
   <link rel="stylesheet" href="pages.css">
@@ -257,8 +260,18 @@ def page(l):
     "url": "{url}",
     "areaServed": {{ "@type": "AdministrativeArea", "name": "Québec" }},
     "audience": {{ "@type": "BusinessAudience", "numberOfEmployees": {{ "@type": "QuantitativeValue", "minValue": 5, "maxValue": 25 }} }},
-    "provider": {{ "@type": ["AccountingService", "LocalBusiness"], "name": "Affaire de Chiffres", "url": "{SITE}",
+    "provider": {{ "@type": ["AccountingService", "LocalBusiness"], "@id": "{SITE}#cabinet", "name": "Affaire de Chiffres", "url": "{SITE}",
       "address": {{ "@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA" }} }}
+  }}
+  </script>
+  <script type="application/ld+json">
+  {{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {{ "@type": "ListItem", "position": 1, "name": "Accueil", "item": "{SITE}" }},
+      {{ "@type": "ListItem", "position": 2, "name": "Comptable {nom}", "item": "{url}" }}
+    ]
   }}
   </script>
   <script type="application/ld+json">
@@ -272,7 +285,7 @@ def page(l):
 <body>
   <header class="nav-header" id="nav-header">
     <nav class="nav-container" role="navigation" aria-label="Navigation principale">
-      <a href="index.html" class="nav-logo"><img src="images/Logo_Rectangle_blanc_v1.png" alt="Logo Affaire de Chiffres" class="nav-logo-img" width="160" height="40"></a>
+      <a href="index.html" class="nav-logo"><img src="images/Logo_Rectangle_blanc_v1.webp" alt="Logo Affaire de Chiffres" class="nav-logo-img" width="160" height="40"></a>
       <ul class="nav-links" id="nav-links" role="menubar">
         <li role="none"><a href="index.html#services" role="menuitem">{b("Services", "Services")}</a></li>
         <li role="none"><a href="index.html#forfaits" role="menuitem">{b("Forfaits", "Pricing")}</a></li>
