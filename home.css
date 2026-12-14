@@ -339,19 +339,18 @@ body {
    ================================================================ */
 .adc-services { background: var(--adc-papier); }
 .adc-services__grille { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
-@media (min-width: 900px) { .adc-services__grille { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; } }
+@media (min-width: 900px) { .adc-services__grille { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
 
 .adc-service {
   display: flex;
   flex-direction: column;
-  padding-top: 20px;
-  border-top: 2px solid var(--adc-encre);
+  padding: clamp(24px, 2.6vw, 32px);
+  border-radius: var(--adc-rayon-lg);
+  background: #FEF5EC;                 /* orange ADC pâle, 3 intensités */
 }
-@media (min-width: 900px) {
-  .adc-service { padding: 20px 28px 0; border-left: 1px solid var(--adc-ligne); }
-  .adc-service:first-child { padding-left: 0; border-left: 0; }
-  .adc-service:last-child { padding-right: 0; }
-}
+.adc-service:nth-child(2) { background: #FCEEDF; }
+.adc-service:nth-child(3) { background: #F9E6D0; }
+.adc-service .adc-service__prix { border-top-color: rgba(154, 79, 7, 0.16); }
 .adc .adc-service h3 {
   font-family: var(--adc-serif);
   font-weight: 400;
