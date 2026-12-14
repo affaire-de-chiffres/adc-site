@@ -14,6 +14,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **Hero** (Charles) : « cabinet familial » → « cabinet boutique » (hero et À propos, FR/EN) ; lien « Nos services » retiré du hero (accueil et pages par logiciel : un seul appel à l'action, la réservation), sous-titre raccourci, « tout sous le même toit » (les logiciels sont déjà dans la grille). Les tuiles-liens Sage, Odoo et Xero ont maintenant un texte de remplacement (nom accessible du lien, utile aussi pour Google).
 - **Conversion, point 2** (Charles, 14 déc.) : KNIME retiré de l'accueil (services, processus, forfait Premium, À propos) et du carrousel de l'ancienne page forfait-complet ; « Depuis 2017 » retiré du texte À propos (FR/EN ; `foundingDate` reste dans le balisage) ; pastille « Populaire » du forfait Complet et son style retirés.
 - **À propos** (Charles) : paragraphe de présentation retiré ; le titre est suivi directement du profil du fondateur (trait de séparation retiré) ; nom de l'employeur du fondateur retiré de sa biographie.
+- **Forfaits** (Charles) : estimations « ≈ … tout inclus avec logiciels » retirées (les logiciels sont facturés à part) ; intro « tout inclus » → « à tarif fixe » ; la note « logiciels tiers non inclus » reste.
 
 ## 2026-12-12 — Session 7 : retouches de Charles (KISS)
 
