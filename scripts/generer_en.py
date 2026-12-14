@@ -1,6 +1,7 @@
 """Génère la version anglaise indexable du site dans en/ (une adresse par langue).
 
-Usage : python3 scripts/pages_logiciels.py && python3 scripts/generer_en.py
+Usage : python3 scripts/pages_logiciels.py && python3 scripts/articles.py && python3 scripts/generer_en.py
+(articles.py vient du fil des publications LinkedIn ; generer_en.py réécrit sitemap.xml en dernier.)
 
 Les pages gardent leurs textes FR et EN côte à côte (data-lang). Ce script :
   1. écrit en/<page> : seuls les éléments data-lang="en" restent, <html lang="en">,
@@ -144,6 +145,9 @@ def plan_du_site():
                        f'    <xhtml:link rel="alternate" hreflang="en-CA" href="{url(page, True)}"/>',
                        f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url(page)}"/>',
                        f"    <priority>{prio}</priority>", "  </url>"]
+    # Articles publiés (scripts/articles.py) : français seulement, sans hreflang
+    for art in sorted((RACINE / "articles").glob("*.html")):
+        lignes += ["  <url>", f"    <loc>{SITE}articles/{art.name}</loc>", "    <priority>0.5</priority>", "  </url>"]
     lignes.append("</urlset>")
     (RACINE / "sitemap.xml").write_text("\n".join(lignes) + "\n", encoding="utf-8")
     print("sitemap.xml")
