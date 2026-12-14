@@ -493,19 +493,6 @@ body {
   color: #fff;
   text-underline-offset: 4px;
 }
-.adc-forfait__badge {
-  position: absolute;
-  top: 20px;
-  right: 18px;
-  padding: 3px 8px;
-  border-radius: 4px;
-  background: var(--adc-ambre);
-  color: var(--adc-encre);
-  font-family: var(--adc-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
 
 .adc-forfait--vedette { background: var(--adc-encre); border-color: var(--adc-encre); color: var(--adc-nuit-texte); }
 .adc .adc-forfait--vedette .adc-forfait__nom,
