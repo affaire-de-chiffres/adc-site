@@ -305,7 +305,6 @@ def page(l):
               f"We support Quebec SMBs with 5 to 25 employees that keep their books in {nom}. We work directly in your file: you keep your software, your data and your access.")}</p>
           <div class="adc-hero__cta adc-anim" style="--d:.24s">
             <a href="{BOOKINGS}" target="_blank" rel="noopener noreferrer" class="adc-btn" data-event="logiciel_cta_click">{b("Réserver un appel de 30 minutes", "Book a 30-minute call")}{FLECHE}</a>
-            <a href="#services" class="adc-lien">{b("Ce que nous faisons", "What we do")}</a>
             <p class="adc-cta-note">{b("Sans frais · Sans engagement · Réponse en 24&nbsp;h ouvrables", "No charge · No commitment · Reply within 24 business hours")}</p>
           </div>
           <p class="adc-hero__ordre adc-anim" style="--d:.32s">{BOUCLIER}{b("Membre en règle de l'Ordre des CPA du Québec", "Member in good standing of the Ordre des CPA du Québec")}</p>
