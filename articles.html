@@ -1,23 +1,21 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-page-langue="fr" data-autre-langue="en/articles.html">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VJ7J8CYD5E"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-VJ7J8CYD5E');
-  </script>
+  <script src="consentement.js" defer></script>
 
   <title>Articles | Affaire de Chiffres — CPA Montréal</title>
 
   <meta name="description" id="meta-description" content="Articles, publications LinkedIn et guides pratiques par Affaire de Chiffres, cabinet CPA à Montréal.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://affairedechiffres.com/articles.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://affairedechiffres.com/articles.html">
+  <link rel="alternate" hreflang="en-CA" href="https://affairedechiffres.com/en/articles.html">
+  <link rel="alternate" hreflang="x-default" href="https://affairedechiffres.com/articles.html">
+  <script src="langue-page.js"></script>
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -26,23 +24,25 @@
   <meta property="og:title" id="og-title" content="Articles | Affaire de Chiffres">
   <meta property="og:description" id="og-description" content="Articles, publications LinkedIn et guides pratiques par Affaire de Chiffres.">
   <meta property="og:url" content="https://affairedechiffres.com/articles.html">
-  <meta property="og:image" content="https://affairedechiffres.com/images/Bannière_Linked_In_ADC.png">
+  <meta property="og:image" content="https://affairedechiffres.com/images/og-affaire-de-chiffres.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" id="tw-title" content="Articles | Affaire de Chiffres">
   <meta name="twitter:description" id="tw-description" content="Articles, publications LinkedIn et guides pratiques par Affaire de Chiffres.">
-  <meta name="twitter:image" content="https://affairedechiffres.com/images/Bannière_Linked_In_ADC.png">
+  <meta name="twitter:image" content="https://affairedechiffres.com/images/og-affaire-de-chiffres.png">
 
   <meta name="theme-color" content="#15140F">
 
-  <link rel="icon" type="image/png" href="images/Logo_Carré_blanc_v1.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="images/Logo_Carré_blanc_v1.png">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="home.css">
   <link rel="stylesheet" href="pages.css">
@@ -56,13 +56,10 @@
     <nav class="nav-container" role="navigation" aria-label="Navigation principale">
 
       <a href="index.html" class="nav-logo">
-        <img src="images/Logo_Rectangle_blanc_v1.png" alt="Logo Affaire de Chiffres" id="img-logo-nav" class="nav-logo-img" width="160" height="40">
+        <img src="images/Logo_Rectangle_blanc_v1.webp" alt="Logo Affaire de Chiffres" id="img-logo-nav" class="nav-logo-img" width="160" height="40">
       </a>
 
       <ul class="nav-links" id="nav-links" role="menubar">
-        <li role="none">
-          <a href="index.html#approche" role="menuitem"><span data-lang="fr">Approche</span><span data-lang="en">Approach</span></a>
-        </li>
         <li role="none">
           <a href="index.html#services" role="menuitem"><span data-lang="fr">Services</span><span data-lang="en">Services</span></a>
         </li>
@@ -177,7 +174,6 @@
           </a>
         </div>
         <div class="footer-cpa-badge">
-          <img src="images/cpa-badge-placeholder.png" alt="Membre de l'Ordre des CPA du Quebec" class="footer-cpa-img" width="80" height="80" loading="lazy" onerror="this.style.display='none'">
         </div>
       </div>
       <div class="footer-bottom">
@@ -185,6 +181,7 @@
           <span data-lang="fr">&copy; 2026 Affaire de Chiffres. Tous droits reserves.</span>
           <span data-lang="en">&copy; 2026 Affaire de Chiffres. All rights reserved.</span>
         </p>
+        <p class="footer-politique"><a href="index.html#confidentialite" class="lien-politique"><span data-lang="fr">Politique de confidentialité</span><span data-lang="en">Privacy policy</span></a> · <a href="#" class="lien-politique" data-temoins><span data-lang="fr">Témoins</span><span data-lang="en">Cookies</span></a></p>
         <a href="index.html#accueil" class="footer-retour-haut">
           <span data-lang="fr">Retour a l'accueil</span>
           <span data-lang="en">Back to home</span>
@@ -204,8 +201,8 @@
     var langueActive = 'fr';
 
     var logosParLangue = {
-      fr: { nav: 'images/Logo_Rectangle_blanc_v1.png', favicon: 'images/Logo_Carré_blanc_v1.png' },
-      en: { nav: 'images/Logo_Rectangle_transparent_EN_v1.png', favicon: 'images/Logo_Square_transparent_EN_v1.png' }
+      fr: { nav: '/images/Logo_Rectangle_blanc_v1.webp', favicon: '/images/favicon.png' },
+      en: { nav: '/images/Logo_Rectangle_transparent_EN_v1.webp', favicon: '/images/favicon.png' }
     };
 
     function appliquerLangue(langue) {

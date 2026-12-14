@@ -5,17 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VJ7J8CYD5E"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-VJ7J8CYD5E');
-  </script>
+  <script src="consentement.js" defer></script>
 
   <title>Forfait Complet | Affaire de Chiffres — CPA Montréal</title>
 
-  <meta name="description" content="Forfait comptable complet dès 650 $/mois : tenue de livres, déclarations T2, TPS/TVQ, états financiers et intégration technologique. Premier mois satisfait ou remboursé.">
+  <meta name="description" content="Forfait comptable complet dès 650 $/mois : tenue de livres, déclarations T2, TPS/TVQ, états financiers et intégration technologique.">
   <meta name="robots" content="noindex, follow">
 
   <!-- Open Graph — pour partage social par les affiliés -->
@@ -23,24 +17,26 @@
   <meta property="og:site_name" content="Affaire de Chiffres">
   <meta property="og:locale" content="fr_CA">
   <meta property="og:title" content="Forfait Complet dès 650 $/mois | Affaire de Chiffres CPA">
-  <meta property="og:description" content="Comptabilité complète pour PME : tenue de livres, déclarations fiscales, états financiers et accompagnement technologique. Premier mois satisfait ou remboursé.">
+  <meta property="og:description" content="Comptabilité complète pour PME : tenue de livres, déclarations fiscales, états financiers et accompagnement technologique.">
   <meta property="og:url" content="https://affairedechiffres.com/forfait-complet.html">
-  <meta property="og:image" content="https://affairedechiffres.com/images/Bannière_Linked_In_ADC.png">
+  <meta property="og:image" content="https://affairedechiffres.com/images/og-affaire-de-chiffres.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Forfait Complet dès 650 $/mois | Affaire de Chiffres CPA">
-  <meta name="twitter:description" content="Comptabilité complète pour PME : tenue de livres, déclarations fiscales, états financiers. Premier mois satisfait ou remboursé.">
-  <meta name="twitter:image" content="https://affairedechiffres.com/images/Bannière_Linked_In_ADC.png">
+  <meta name="twitter:description" content="Comptabilité complète pour PME : tenue de livres, déclarations fiscales, états financiers.">
+  <meta name="twitter:image" content="https://affairedechiffres.com/images/og-affaire-de-chiffres.png">
 
   <meta name="theme-color" content="#15140F">
 
-  <link rel="icon" type="image/png" href="images/Logo_Carré_blanc_v1.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="images/Logo_Carré_blanc_v1.png">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="home.css">
 
@@ -532,7 +528,7 @@
   <header class="nav-header" id="nav-header">
     <nav class="nav-container" role="navigation" aria-label="Navigation">
       <a href="index.html" class="nav-logo">
-        <img src="images/Logo_Rectangle_blanc_v1.png" alt="Logo Affaire de Chiffres" class="nav-logo-img" width="160" height="40">
+        <img src="images/Logo_Rectangle_blanc_v1.webp" alt="Logo Affaire de Chiffres" class="nav-logo-img" width="160" height="40">
       </a>
       <div class="nav-droite">
         <div class="nav-langue">
@@ -560,8 +556,8 @@
       <span data-lang="en">Your accounting and tax compliance,<br><span class="lp-accent">starting at $650/month</span></span>
     </h1>
     <p class="lp-subtitle lp-hero-anim lp-hero-d3">
-      <span data-lang="fr">Un service clé en main : tenue de livres, déclarations d'impôt et TPS/TVQ, états financiers et automatisation — tout est pris en charge par un CPA, CA senior. Concentrez-vous sur votre croissance, on s'occupe du reste.</span>
-      <span data-lang="en">A turnkey service: bookkeeping, tax returns and GST/QST, financial statements and automation — all handled by a senior CPA, CA. Focus on growing your business, we handle the rest.</span>
+      <span data-lang="fr">Un service clé en main : tenue de livres, déclarations d'impôt et TPS/TVQ, états financiers et automatisation — tout est pris en charge par un CPA senior. Concentrez-vous sur votre croissance, on s'occupe du reste.</span>
+      <span data-lang="en">A turnkey service: bookkeeping, tax returns and GST/QST, financial statements and automation — all handled by a senior CPA. Focus on growing your business, we handle the rest.</span>
     </p>
     <div class="lp-hero-anim lp-hero-d4">
       <a href="#lp-booking" class="btn btn-primaire">
@@ -570,11 +566,6 @@
       </a>
     </div>
     <div class="lp-trust-pills lp-hero-anim lp-hero-d5">
-      <span class="lp-trust-pill">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        <span data-lang="fr">Premier mois satisfait ou remboursé</span>
-        <span data-lang="en">First month money-back guarantee</span>
-      </span>
       <span class="lp-trust-pill">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
         <span data-lang="fr">Sans engagement</span>
@@ -623,19 +614,17 @@
       <div class="carrousel-wrapper">
         <div class="carrousel-piste">
           <div class="carrousel-logo"><img src="images/Carrousel/Dext-greyscale.png" alt="Dext" loading="lazy"></div>
-          <div class="carrousel-logo"><img src="images/Carrousel/KNIME-greyscale.png" alt="KNIME" loading="lazy"></div>
-          <div class="carrousel-logo"><img src="images/Carrousel/Xero-greyscale.png" alt="Xero" loading="lazy"></div>
-          <div class="carrousel-logo"><img src="images/Carrousel/QuickBooks-greyscale.png" alt="QuickBooks" loading="lazy"></div>
+          <div class="carrousel-logo"><img src="images/Carrousel/Xero-greyscale.webp" alt="Xero" loading="lazy"></div>
+          <div class="carrousel-logo"><img src="images/Carrousel/QuickBooks-greyscale.webp" alt="QuickBooks" loading="lazy"></div>
           <div class="carrousel-logo"><img src="images/Carrousel/Microsoft%20Dynamics%20365-greyscale.png" alt="Microsoft Dynamics 365" loading="lazy"></div>
-          <div class="carrousel-logo"><img src="images/Carrousel/Acomba-greyscale.png" alt="Acomba" loading="lazy"></div>
+          <div class="carrousel-logo"><img src="images/Carrousel/Acomba-greyscale.webp" alt="Acomba" loading="lazy"></div>
           <div class="carrousel-logo"><img src="images/Carrousel/Ramp-greyscale.png" alt="Ramp" loading="lazy"></div>
           <!-- Doublés pour boucle infinie -->
           <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/Dext-greyscale.png" alt="" loading="lazy"></div>
-          <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/KNIME-greyscale.png" alt="" loading="lazy"></div>
-          <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/Xero-greyscale.png" alt="" loading="lazy"></div>
-          <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/QuickBooks-greyscale.png" alt="" loading="lazy"></div>
+          <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/Xero-greyscale.webp" alt="" loading="lazy"></div>
+          <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/QuickBooks-greyscale.webp" alt="" loading="lazy"></div>
           <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/Microsoft%20Dynamics%20365-greyscale.png" alt="" loading="lazy"></div>
-          <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/Acomba-greyscale.png" alt="" loading="lazy"></div>
+          <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/Acomba-greyscale.webp" alt="" loading="lazy"></div>
           <div class="carrousel-logo" aria-hidden="true"><img src="images/Carrousel/Ramp-greyscale.png" alt="" loading="lazy"></div>
         </div>
       </div>
@@ -648,8 +637,8 @@
   <section class="lp-details">
     <div class="lp-details-inner">
       <h2 class="scroll-reveal">
-        <span data-lang="fr">Tout est inclus. Zéro surprise.</span>
-        <span data-lang="en">Everything's included. Zero surprises.</span>
+        <span data-lang="fr">Ce qui est compris.</span>
+        <span data-lang="en">What's included.</span>
       </h2>
       <p class="scroll-reveal" style="text-align: center; max-width: 640px; margin: -20px auto 40px; font-size: var(--v2-text-base); color: var(--v2-ink-3); line-height: 1.6;">
         <span data-lang="fr">Comptabilité, conformité fiscale et accompagnement technologique réunis dans un seul forfait mensuel. On devient votre partenaire de croissance en rendant vos opérations comptables légères et évolutives.</span>
@@ -667,21 +656,16 @@
               <span data-lang="fr">Complet</span><span data-lang="en">Complete</span>
             </h3>
             <p class="forfait-prix">
-              <span data-lang="fr">650 — 900&nbsp;$<span class="forfait-prix-suffixe"> / mois</span></span>
-              <span data-lang="en">$650 — $900<span class="forfait-prix-suffixe"> / month</span></span>
-            </p>
-            <p class="forfait-prix-detail">
-              <span data-lang="fr">≈ 730 — 1 000 $/mois tout inclus avec logiciels</span>
-              <span data-lang="en">≈ $730 — $1,000/mo all-in (incl. software)</span>
+              <span data-lang="fr">650 à 900&nbsp;$<span class="forfait-prix-suffixe"> / mois</span></span>
+              <span data-lang="en">$650 to $900<span class="forfait-prix-suffixe"> / month</span></span>
             </p>
           </div>
           <ul class="forfait-liste">
-            <li><span data-lang="fr">Tenue de livres complète</span><span data-lang="en">Complete bookkeeping</span></li>
+            <li><span data-lang="fr">Tenue de livres</span><span data-lang="en">Bookkeeping</span></li>
             <li><span data-lang="fr">Intégration technologique et accompagnement</span><span data-lang="en">Technology onboarding and support</span></li>
             <li><span data-lang="fr">Déclarations T2 (impôt des sociétés)</span><span data-lang="en">T2 corporate tax filings</span></li>
             <li><span data-lang="fr">Déclarations TPS/TVQ</span><span data-lang="en">GST/QST filings</span></li>
             <li><span data-lang="fr">États financiers complets</span><span data-lang="en">Complete financial statements</span></li>
-            <li><span data-lang="fr">Premier mois satisfait ou remboursé</span><span data-lang="en">First month money-back guarantee</span></li>
           </ul>
           <a href="#lp-booking" class="btn btn-primaire btn-carte-plein">
             <span data-lang="fr">Réserver ma consultation</span>
@@ -701,7 +685,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
           </div>
           <div>
-            <h4><span data-lang="fr">Tenue de livres complète</span><span data-lang="en">Complete bookkeeping</span></h4>
+            <h4><span data-lang="fr">Tenue de livres</span><span data-lang="en">Bookkeeping</span></h4>
             <p><span data-lang="fr">Saisie, rapprochement bancaire, suivi des comptes — chaque dollar est comptabilisé pour que vous ayez toujours un portrait clair de vos finances.</span><span data-lang="en">Data entry, bank reconciliation, account monitoring — every dollar accounted for so you always have a clear financial picture.</span></p>
           </div>
         </div>
@@ -763,18 +747,12 @@
 
         <div class="lp-garantie-card scroll-reveal">
           <div class="garantie-numero">02</div>
-          <h3><span data-lang="fr">Premier mois satisfait ou remboursé</span><span data-lang="en">First month money-back guarantee</span></h3>
-          <p><span data-lang="fr">Si après 30 jours vous n'êtes pas convaincu, on vous rembourse intégralement et on remet vos données.</span><span data-lang="en">If after 30 days you're not convinced, we refund in full and hand back your data.</span></p>
-        </div>
-
-        <div class="lp-garantie-card scroll-reveal">
-          <div class="garantie-numero">03</div>
           <h3><span data-lang="fr">Sans frais d'installation</span><span data-lang="en">No setup fees</span></h3>
           <p><span data-lang="fr">Aucun frais caché, aucun contrat annuel. Mois par mois, avec 30 jours d'avis pour résilier.</span><span data-lang="en">No hidden fees, no annual contract. Month-to-month, 30 days notice to cancel.</span></p>
         </div>
 
         <div class="lp-garantie-card scroll-reveal">
-          <div class="garantie-numero">04</div>
+          <div class="garantie-numero">03</div>
           <h3><span data-lang="fr">Données au Canada, conforme Loi 25</span><span data-lang="en">Canadian data, Law 25 compliant</span></h3>
           <p><span data-lang="fr">Données chiffrées de bout en bout, hébergées au Canada. 2FA sur tous les systèmes.</span><span data-lang="en">End-to-end encrypted data, hosted in Canada. 2FA on all systems.</span></p>
         </div>
@@ -864,6 +842,7 @@
             <span data-lang="fr">Politique de confidentialité</span>
             <span data-lang="en">Privacy policy</span>
           </a>
+          · <a href="#" class="lien-politique" data-temoins><span data-lang="fr">Témoins</span><span data-lang="en">Cookies</span></a>
         </p>
       </div>
     </div>

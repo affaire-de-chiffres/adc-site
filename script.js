@@ -26,20 +26,20 @@
 
   // Titres de page selon la langue
   var titresPage = {
-    fr: 'Affaire de Chiffres | CPA Montréal — Fiscalité, Comptabilité',
-    en: 'Affaire de Chiffres | CPA Montréal — Tax Planning, Bookkeeping'
+    fr: 'Comptable CPA pour PME au Québec | Affaire de Chiffres',
+    en: 'CPA Accountant for Quebec SMBs | Affaire de Chiffres'
   };
 
   // Meta descriptions selon la langue
   var metaDescriptions = {
-    fr: 'Cabinet CPA familial à Montréal : tenue de livres, planification fiscale et intégration technologique pour PME et sociétés du Québec. Fondé en 2017.',
-    en: 'Family-run CPA firm in Montréal: bookkeeping, tax planning and technology integration for Quebec SMBs and corporations. Founded in 2017.'
+    fr: 'Cabinet CPA pour les PME du Québec qui utilisent QuickBooks Online, Acomba GO, Sage, Odoo ou Xero : tenue de livres, TPS/TVQ, états financiers et fiscalité.',
+    en: 'CPA firm for Quebec SMBs using QuickBooks Online, Acomba GO, Sage, Odoo or Xero: bookkeeping, GST/QST, financial statements and tax.'
   };
 
   // Meta keywords selon la langue
   var metaKeywords = {
-    fr: 'CPA Montréal, comptable Montréal, fiscalité, tenue de livres, planification fiscale, intégration technologique, cabinet comptable Montérégie, Affaire de Chiffres',
-    en: 'CPA Montreal, accountant Montreal, tax planning, bookkeeping, technology integration, accounting firm, Affaire de Chiffres'
+    fr: 'comptable PME Québec, CPA Montréal, comptable QuickBooks Online, comptable Acomba GO, comptable Sage, comptable Odoo, comptable Xero, tenue de livres, TPS TVQ, Affaire de Chiffres',
+    en: 'Quebec SMB accountant, CPA Montreal, QuickBooks Online accountant, Acomba GO accountant, Sage accountant, Odoo accountant, Xero accountant, bookkeeping, Affaire de Chiffres'
   };
 
   // OG locales
@@ -57,12 +57,12 @@
   // Logos selon la langue (nav + favicon)
   var logosParLangue = {
     fr: {
-      nav: 'images/Logo_Rectangle_blanc_v1.png',
-      favicon: 'images/Logo_Carré_blanc_v1.png'
+      nav: '/images/Logo_Rectangle_blanc_v1.webp',
+      favicon: '/images/favicon.png'
     },
     en: {
-      nav: 'images/Logo_Rectangle_transparent_EN_v1.png',
-      favicon: 'images/Logo_Square_transparent_EN_v1.png'
+      nav: '/images/Logo_Rectangle_transparent_EN_v1.webp',
+      favicon: '/images/favicon.png'
     }
   };
 
@@ -120,8 +120,9 @@
       }
     }
 
-    // Mettre à jour le titre de la page (onglet du navigateur)
-    document.title = titresPage[langue] || titresPage.fr;
+    // Titre et balises SEO : page d'accueil seulement (les autres pages ont les leurs)
+    var estAccueil = !!document.getElementById('accueil');
+    if (estAccueil) document.title = titresPage[langue] || titresPage.fr;
 
     // Mettre à jour l'attribut lang sur <html> pour l'accessibilité
     document.documentElement.lang = langue;
@@ -159,28 +160,30 @@
       hamburger.setAttribute('aria-label', ariaHamburger[langue][etat]);
     }
 
-    // Mettre à jour les balises meta SEO
-    var metaDesc = document.getElementById('meta-description');
-    if (metaDesc) metaDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
+    // Mettre à jour les balises meta SEO (accueil seulement)
+    if (estAccueil) {
+      var metaDesc = document.getElementById('meta-description');
+      if (metaDesc) metaDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
 
-    var metaKw = document.getElementById('meta-keywords');
-    if (metaKw) metaKw.setAttribute('content', metaKeywords[langue] || metaKeywords.fr);
+      var metaKw = document.getElementById('meta-keywords');
+      if (metaKw) metaKw.setAttribute('content', metaKeywords[langue] || metaKeywords.fr);
 
-    // Mettre à jour les balises Open Graph et Twitter Card
-    var ogTitle = document.getElementById('og-title');
-    if (ogTitle) ogTitle.setAttribute('content', titresPage[langue] || titresPage.fr);
+      // Mettre à jour les balises Open Graph et Twitter Card
+      var ogTitle = document.getElementById('og-title');
+      if (ogTitle) ogTitle.setAttribute('content', titresPage[langue] || titresPage.fr);
 
-    var ogDesc = document.getElementById('og-description');
-    if (ogDesc) ogDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
+      var ogDesc = document.getElementById('og-description');
+      if (ogDesc) ogDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
 
-    var ogLocale = document.getElementById('og-locale');
-    if (ogLocale) ogLocale.setAttribute('content', ogLocales[langue] || ogLocales.fr);
+      var ogLocale = document.getElementById('og-locale');
+      if (ogLocale) ogLocale.setAttribute('content', ogLocales[langue] || ogLocales.fr);
 
-    var twTitle = document.getElementById('tw-title');
-    if (twTitle) twTitle.setAttribute('content', titresPage[langue] || titresPage.fr);
+      var twTitle = document.getElementById('tw-title');
+      if (twTitle) twTitle.setAttribute('content', titresPage[langue] || titresPage.fr);
 
-    var twDesc = document.getElementById('tw-description');
-    if (twDesc) twDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
+      var twDesc = document.getElementById('tw-description');
+      if (twDesc) twDesc.setAttribute('content', metaDescriptions[langue] || metaDescriptions.fr);
+    }
 
     // Mettre à jour les alt text des images selon la langue
     var alts = altTextes[langue] || altTextes.fr;
@@ -581,6 +584,15 @@
     var elements = document.querySelectorAll('.scroll-reveal');
     if (elements.length === 0) return;
 
+    // Cascade : chaque élément apparaît un peu après son voisin précédent
+    elements.forEach(function (el) {
+      var freres = Array.prototype.filter.call(el.parentElement.children, function (f) {
+        return f.classList.contains('scroll-reveal');
+      });
+      var rang = freres.indexOf(el);
+      if (rang > 0) el.style.setProperty('--delai', Math.min(rang * 0.12, 0.6) + 's');
+    });
+
     var options = {
       root: null,
       rootMargin: '0px',
@@ -665,140 +677,58 @@
   }
 
   /* ------------------------------------------
-     8. FORMULAIRE DE CONTACT — Soumission AJAX
+     8. FORMULAIRES (Formspree → avis à conseils@affairedechiffres.com)
+     Infolettre et demande de rendez-vous. Remplacer A_REMPLACER par
+     l'identifiant du formulaire Formspree (il n'est pas secret).
      ------------------------------------------ */
+
+  var FORMSPREE = 'https://formspree.io/f/A_REMPLACER';
 
   var messagesFormulaire = {
     fr: {
-      succes: 'Votre message a été envoyé avec succès. Nous vous répondrons dans les 24 prochaines heures.',
-      erreur: 'Une erreur est survenue lors de l\'envoi. Veuillez réessayer ou nous écrire directement à conseils@affairedechiffres.com.',
-      envoi: 'Envoi en cours...',
-      validation: 'Veuillez corriger les erreurs ci-dessus avant d\'envoyer.',
-      nomVide: 'Veuillez entrer votre nom.',
-      courrielVide: 'Veuillez entrer votre adresse courriel.',
-      courrielInvalide: 'Veuillez entrer une adresse courriel valide (ex. : nom@domaine.com).'
+      demande: 'Merci. Votre demande nous a été transmise ; nous vous répondons dans les 24 heures ouvrables.',
+      infolettre: 'Merci. Votre inscription est enregistrée.',
+      erreur: 'L\'envoi n\'a pas fonctionné. Réessayez ou écrivez-nous à conseils@affairedechiffres.com.',
+      inactif: 'Ce formulaire n\'est pas encore activé. Écrivez-nous à conseils@affairedechiffres.com.',
+      envoi: 'Envoi en cours…',
+      champs: 'Vérifiez les champs en rouge.'
     },
     en: {
-      succes: 'Your message was sent successfully. We will get back to you within 24 hours.',
-      erreur: 'An error occurred while sending. Please try again or email us directly at conseils@affairedechiffres.com.',
-      envoi: 'Sending...',
-      validation: 'Please correct the errors above before submitting.',
-      nomVide: 'Please enter your name.',
-      courrielVide: 'Please enter your email address.',
-      courrielInvalide: 'Please enter a valid email address (e.g. name@domain.com).'
+      demande: 'Thank you. Your request has been sent; we reply within 24 business hours.',
+      infolettre: 'Thank you. Your subscription is recorded.',
+      erreur: 'Sending failed. Try again or email us at conseils@affairedechiffres.com.',
+      inactif: 'This form is not active yet. Email us at conseils@affairedechiffres.com.',
+      envoi: 'Sending…',
+      champs: 'Please check the fields in red.'
     }
   };
 
-  var regexCourriel = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-  function afficherErreurChamp(champ, idErreur, message) {
-    var span = document.getElementById(idErreur);
-    if (message) {
-      span.textContent = message;
-      span.classList.add('visible');
-      champ.classList.add('champ-invalide');
-    } else {
-      span.textContent = '';
-      span.classList.remove('visible');
-      champ.classList.remove('champ-invalide');
-    }
-  }
-
-  function validerNom() {
-    var champ = document.getElementById('champ-nom');
-    var msgs = messagesFormulaire[langueActive] || messagesFormulaire.fr;
-    if (champ.value.trim() === '') {
-      afficherErreurChamp(champ, 'erreur-nom', msgs.nomVide);
-      return false;
-    }
-    afficherErreurChamp(champ, 'erreur-nom', null);
-    return true;
-  }
-
-  function validerCourriel() {
-    var champ = document.getElementById('champ-courriel');
-    var msgs = messagesFormulaire[langueActive] || messagesFormulaire.fr;
-    var valeur = champ.value.trim();
-    if (valeur === '') {
-      afficherErreurChamp(champ, 'erreur-courriel', msgs.courrielVide);
-      return false;
-    }
-    if (!regexCourriel.test(valeur)) {
-      afficherErreurChamp(champ, 'erreur-courriel', msgs.courrielInvalide);
-      return false;
-    }
-    afficherErreurChamp(champ, 'erreur-courriel', null);
-    return true;
-  }
-
   function initialiserFormulaire() {
-    var formulaire = document.getElementById('formulaire-contact');
-    if (!formulaire) return;
-
-    var champNom = document.getElementById('champ-nom');
-    var champCourriel = document.getElementById('champ-courriel');
-
-    champNom.addEventListener('blur', validerNom);
-    champCourriel.addEventListener('blur', validerCourriel);
-
-    champNom.addEventListener('input', function () {
-      if (champNom.value.trim() !== '') {
-        afficherErreurChamp(champNom, 'erreur-nom', null);
-      }
-    });
-    champCourriel.addEventListener('input', function () {
-      var valeur = champCourriel.value.trim();
-      if (valeur !== '' && regexCourriel.test(valeur)) {
-        afficherErreurChamp(champCourriel, 'erreur-courriel', null);
-      }
-    });
-
-    formulaire.addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      var msgDiv = document.getElementById('form-message');
-      var btnEnvoyer = formulaire.querySelector('.btn-envoyer');
-      var msgs = messagesFormulaire[langueActive] || messagesFormulaire.fr;
-
-      var nomValide = validerNom();
-      var courrielValide = validerCourriel();
-
-      if (!nomValide || !courrielValide) {
-        msgDiv.textContent = msgs.validation;
-        msgDiv.className = 'form-message form-message-erreur';
-        if (!nomValide) champNom.focus();
-        else champCourriel.focus();
-        return;
-      }
-
-      msgDiv.textContent = msgs.envoi;
-      msgDiv.className = 'form-message form-message-envoi';
-      btnEnvoyer.disabled = true;
-
-      var formData = new FormData(formulaire);
-
-      fetch(formulaire.action, {
-        method: 'POST',
-        body: formData,
-        headers: { 'Accept': 'application/json' }
-      })
-      .then(function (response) {
-        if (response.ok) {
-          msgDiv.textContent = msgs.succes;
-          msgDiv.className = 'form-message form-message-succes';
-          formulaire.reset();
-          afficherErreurChamp(champNom, 'erreur-nom', null);
-          afficherErreurChamp(champCourriel, 'erreur-courriel', null);
-        } else {
-          msgDiv.textContent = msgs.erreur;
-          msgDiv.className = 'form-message form-message-erreur';
-        }
-        btnEnvoyer.disabled = false;
-      })
-      .catch(function () {
-        msgDiv.textContent = msgs.erreur;
-        msgDiv.className = 'form-message form-message-erreur';
-        btnEnvoyer.disabled = false;
+    var formulaires = document.querySelectorAll('form[data-formulaire]');
+    Array.prototype.forEach.call(formulaires, function (f) {
+      var etat = f.querySelector('.adc-form__etat');
+      var bouton = f.querySelector('[type="submit"]');
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var msgs = messagesFormulaire[langueActive] || messagesFormulaire.fr;
+        var invalides = Array.prototype.filter.call(f.querySelectorAll('[required]'), function (c) {
+          var ok = c.checkValidity() && (c.type === 'checkbox' || c.value.trim() !== '');
+          c.classList.toggle('champ-invalide', !ok);
+          return !ok;
+        });
+        if (invalides.length) { etat.textContent = msgs.champs; invalides[0].focus(); return; }
+        if (FORMSPREE.indexOf('A_REMPLACER') !== -1) { etat.textContent = msgs.inactif; return; }
+        etat.textContent = msgs.envoi;
+        bouton.disabled = true;
+        fetch(FORMSPREE, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
+          .then(function (r) {
+            if (!r.ok) throw new Error(r.status);
+            etat.textContent = msgs[f.getAttribute('data-formulaire')] || msgs.demande;
+            f.reset();
+            if (typeof gtag === 'function') gtag('event', 'formulaire_' + f.getAttribute('data-formulaire'));
+          })
+          .catch(function () { etat.textContent = msgs.erreur; })
+          .then(function () { bouton.disabled = false; });
       });
     });
   }
@@ -820,6 +750,8 @@
     });
 
     btnFermer.addEventListener('click', fermerModale);
+    window.adcOuvrirPolitique = ouvrirModale;
+    if (location.hash === '#confidentialite') ouvrirModale();
 
     modale.addEventListener('click', function (e) {
       if (e.target === modale) {
