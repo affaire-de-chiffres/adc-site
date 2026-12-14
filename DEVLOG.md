@@ -24,6 +24,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **Forfait Premium** (Charles) : « Accès direct au fondateur » retiré ; il reste « Réunion de suivi mensuelle ».
 - **Forfaits** (Charles) : « Tenue de livres standard / complète » → « Tenue de livres » partout (accueil, forfait-complet).
 - **Forfaits** (Charles) : « Réunion de suivi mensuelle » déplacée de Premium vers Complet (Premium la garde par « Tous les services du forfait Complet ») ; Premium : « Génération de rapports mensuels automatisés » ; « Intégration technologique avancée » → « Automatisations et intégration de flux personnalisés » ; nouvelle ligne « Services de gestion de la trésorerie (FP&A) selon vos besoins ».
+- **Contact** : « Estimé sur mesure » (anglicisme) → « Estimation sur mesure ».
 
 ## 2026-12-12 — Session 7 : retouches de Charles (KISS)
 
