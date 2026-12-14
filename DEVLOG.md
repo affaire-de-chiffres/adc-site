@@ -21,6 +21,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **Pixel Meta prêt mais INACTIF** (`consentement.js`, `META = 'A_REMPLACER'`) : une fois l'identifiant inscrit, texte du bandeau « avec Meta », nouvelle version de consentement (tous reconsultés), pixel chargé après « Accepter » seulement, témoins `_fbp`/`_fbc` effacés au refus ; événement `OuvrirCalendrier` sur la page rendez-vous. Avant d'activer : texte du bandeau approuvé et politique (sections 4 et 5) mise à jour.
 - **Garanties** (carte de Charles, 14 déc. 17 h 23 UTC) : « Premier mois satisfait ou remboursé » retiré partout (accueil, page forfait-complet : pastille, liste, carte de garantie, métadonnées) ; titre des forfaits « Un tarif fixe. Zéro facture surprise. » → « Un tarif mensuel fixe, convenu d'avance. » ; forfait-complet « Tout est inclus. Zéro surprise. » → « Ce qui est compris. » (Code de déontologie des CPA, art. 91 et 93).
 - **Plan d'action** (Charles) : précisé « pour automatiser votre comptabilité » (forfait Démarrage, question sur le délai, page rendez-vous).
+- **Forfait Premium** (Charles) : « Accès direct au fondateur » retiré ; il reste « Réunion de suivi mensuelle ».
 
 ## 2026-12-12 — Session 7 : retouches de Charles (KISS)
 
