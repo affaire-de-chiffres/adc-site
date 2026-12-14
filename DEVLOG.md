@@ -4,6 +4,15 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-14 — Articles : publications approuvées dans le CRM
+
+- **`scripts/articles.py`** : lit `articles/donnees/*.json` (textes approuvés par un CPA dans la page Publications du CRM, v2.33.0), génère `articles/<slug>.html` (en-tête, pied, consentement et scripts repris d'`articles.html`, chemins en `../`, données structurées Article, source officielle et mention « information générale ») et remplace la grille d'`articles.html` entre les marqueurs `ARTICLES`. Texte échappé. Ordre : `pages_logiciels.py`, `articles.py`, `generer_en.py` (qui ajoute `articles/*.html` au sitemap).
+- **Filtres** de la page Articles branchés (`data-categorie` des cartes).
+- **pages.css** : bloc « ARTICLES » (cartes sans pastille, filet du haut, titre en serif).
+- Aucun article publié dans cette PR : la grille garde son état vide.
+
+---
+
 ## 2026-12-14 — Session 8 : consentement (Loi 25) et formulaires Formspree
 
 - **Bandeau de consentement aux témoins** (`consentement.js`, chargé par toutes les pages publiques à la place du code gtag) : Google Analytics n'est chargé qu'après « Accepter » ; « Refuser » a le même poids ; choix gardé dans le navigateur ; lien « Témoins » au bas de chaque page pour changer d'avis. Les suivis d'événements vérifient que `gtag` existe.
