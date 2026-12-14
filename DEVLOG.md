@@ -15,6 +15,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **Conversion, point 2** (Charles, 14 déc.) : KNIME retiré de l'accueil (services, processus, forfait Premium, À propos) et du carrousel de l'ancienne page forfait-complet ; « Depuis 2017 » retiré du texte À propos (FR/EN ; `foundingDate` reste dans le balisage) ; pastille « Populaire » du forfait Complet et son style retirés.
 - **À propos** (Charles) : paragraphe de présentation retiré ; le titre est suivi directement du profil du fondateur (trait de séparation retiré) ; nom de l'employeur du fondateur retiré de sa biographie.
 - **Forfaits** (Charles) : estimations « ≈ … tout inclus avec logiciels » retirées (les logiciels sont facturés à part) ; intro « tout inclus » → « à tarif fixe » ; la note « logiciels tiers non inclus » reste.
+- **Lot A conversion** : client cible dans le sous-titre du hero (« PME du Québec de 5 à 25 employés ») ; section « Vos questions, nos réponses » juste avant le CTA final (5 objections en `<details>` natif, sans JS : prix, contrat, changement de comptable, délai, confidentialité ; faits repris de faq.html, secret professionnel = Code de déontologie des CPA art. 39-40).
 
 ## 2026-12-12 — Session 7 : retouches de Charles (KISS)
 

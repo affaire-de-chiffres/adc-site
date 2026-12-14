@@ -571,6 +571,35 @@ body {
 .adc-profil__linkedin:hover { text-decoration-thickness: 2px; }
 
 /* ================================================================
+   QUESTIONS — objections fréquentes avant le CTA final (details natif, sans JS)
+   ================================================================ */
+.adc-questions { background: var(--adc-papier); padding-bottom: 0; }
+.adc-questions__grille { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(20px, 4vw, 64px); align-items: start; }
+@media (min-width: 940px) { .adc-questions__grille { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); } }
+.adc-questions h2 em { display: block; }
+.adc-questions__liste { border-top: 1px solid var(--adc-ligne-forte); }
+.adc-question { border-bottom: 1px solid var(--adc-ligne-forte); }
+.adc-question summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 44px;
+  padding: 18px 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--adc-titre);
+  font-weight: 500;
+  font-size: 1.08rem;
+  color: var(--adc-encre);
+}
+.adc-question summary::-webkit-details-marker { display: none; }
+.adc-question summary::after { content: "+"; font-size: 1.3rem; line-height: 1; color: var(--adc-encre-3); }
+.adc-question[open] summary::after { content: "\2212"; }
+.adc-question p { margin: -4px 0 20px; max-width: 620px; font-size: 0.97rem; line-height: 1.65; color: var(--adc-encre-2); }
+.adc-question a { color: inherit; text-underline-offset: 3px; }
+
+/* ================================================================
    CONTACT — reprise du CTA, centrée, avant le pied sombre
    ================================================================ */
 .adc-contact { background: var(--adc-papier); }
