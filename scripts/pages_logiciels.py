@@ -228,8 +228,7 @@ def page(l):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Page générée par scripts/pages_logiciels.py : modifier le script, pas ce fichier. -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VJ7J8CYD5E"></script>
-  <script>window.dataLayer = window.dataLayer || []; function gtag(){{dataLayer.push(arguments);}} gtag('js', new Date()); gtag('config', 'G-VJ7J8CYD5E');</script>
+  <script src="consentement.js" defer></script>
   <title>{titre_fr}</title>
   <meta name="description" content="{desc_fr}">
   <meta name="robots" content="index, follow">
@@ -407,6 +406,7 @@ def page(l):
       </div>
       <div class="footer-bottom">
         <p>{b("&copy; 2026 Affaire de Chiffres. Tous droits réservés.", "&copy; 2026 Affaire de Chiffres. All rights reserved.")}</p>
+        <p class="footer-politique"><a href="index.html#confidentialite" class="lien-politique">{b("Politique de confidentialité", "Privacy policy")}</a> · <a href="#" class="lien-politique" data-temoins>{b("Témoins", "Cookies")}</a></p>
         <a href="index.html" class="footer-retour-haut">{b("Retour à l'accueil", "Back to home")}</a>
       </div>
     </div>

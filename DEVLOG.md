@@ -4,6 +4,13 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-14 — Session 8 : consentement (Loi 25) et formulaires Formspree
+
+- **Bandeau de consentement aux témoins** (`consentement.js`, chargé par toutes les pages publiques à la place du code gtag) : Google Analytics n'est chargé qu'après « Accepter » ; « Refuser » a le même poids ; choix gardé dans le navigateur ; lien « Témoins » au bas de chaque page pour changer d'avis. Les suivis d'événements vérifient que `gtag` existe.
+- **Formulaires** (accueil) : « Ou écrivez-nous » dans la section Contact (nom, courriel, besoin) et bande noire « Infolettre » en bas de page (nom, courriel, case de consentement non cochée). Un seul formulaire Formspree (`FORMSPREE` dans script.js, `A_REMPLACER` tant que Charles n'a pas donné l'identifiant) ; champ caché `formulaire` pour distinguer les deux ; pot de miel `_gotcha`. L'ancien gestionnaire du formulaire retiré est remplacé.
+- **Politique de confidentialité** mise à jour : témoins et GA, Formspree, communication hors Québec, conservation de l'infolettre, retrait du consentement. Ouverture par `index.html#confidentialite` depuis les sous-pages.
+- **À compléter par Charles** : identifiant Formspree, adresse postale (LCAP), nom et titre du responsable de la protection des renseignements personnels (Loi 25, art. 3.1).
+
 ## 2026-12-12 — Session 7 : retouches de Charles (KISS)
 
 - **Pages par logiciel refaites** (demande de Charles) : même hero noir que l'accueil, avec une carte qui montre le logiciel relié au cabinet et le suivi du mois ; cartes de services avec icônes au trait (la première est propre au logiciel) ; section « Ce que nous vérifions » en onglets (clic et flèches du clavier) ; étapes ; questions fréquentes en accordéon (+ données structurées FAQPage) ; fin sur fond noir avec tuiles vers les autres logiciels ; apparition au défilement. Chaque page garde du contenu propre au logiciel (tâche, 3 points vérifiés, 1 question) pour ne pas tomber dans les « pages satellites » des règles anti-spam de Google.
