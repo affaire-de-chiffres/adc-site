@@ -9,8 +9,7 @@
                        géométriques au trait, lien secondaire souligné.
      · pwc.com/ca    → titres de tuiles en serif sobre, petits libellés gras,
                        angles nets, ton éditorial.
-   Typo : Inter Tight (titres) · Source Serif 4 (titres de tuiles) ·
-          Inter (texte) · IBM Plex Mono (repères).
+   Typo : Inter Tight (titres) · Inter (texte). Deux polices seulement.
    Chargé après styles.css par toutes les pages ; les sous-pages ajoutent
    pages.css. Classes préfixées `adc-`.
    ================================================================ */
@@ -32,9 +31,9 @@
   --adc-nuit-texte:  rgba(255, 255, 255, 0.72);
 
   --adc-titre: 'Inter Tight', 'Inter', 'Helvetica Neue', Arial, sans-serif;
-  --adc-serif: 'Source Serif 4', 'Charter', 'Iowan Old Style', Georgia, serif;
+  --adc-serif: var(--adc-titre);   /* deux polices seulement (vitesse mobile) */
   --adc-sans:  'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
-  --adc-mono:  'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --adc-mono:  var(--adc-sans);
 
   --adc-rayon:    8px;
   --adc-rayon-lg: 12px;

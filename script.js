@@ -57,11 +57,11 @@
   // Logos selon la langue (nav + favicon)
   var logosParLangue = {
     fr: {
-      nav: '/images/Logo_Rectangle_blanc_v1.png',
+      nav: '/images/Logo_Rectangle_blanc_v1.webp',
       favicon: '/images/Logo_Carré_blanc_v1.png'
     },
     en: {
-      nav: '/images/Logo_Rectangle_transparent_EN_v1.png',
+      nav: '/images/Logo_Rectangle_transparent_EN_v1.webp',
       favicon: '/images/Logo_Square_transparent_EN_v1.png'
     }
   };

@@ -16,6 +16,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **À propos** (Charles) : paragraphe de présentation retiré ; le titre est suivi directement du profil du fondateur (trait de séparation retiré) ; nom de l'employeur du fondateur retiré de sa biographie.
 - **Forfaits** (Charles) : estimations « ≈ … tout inclus avec logiciels » retirées (les logiciels sont facturés à part) ; intro « tout inclus » → « à tarif fixe » ; la note « logiciels tiers non inclus » reste.
 - **Lot A conversion** : client cible dans le sous-titre du hero (« PME du Québec de 5 à 25 employés ») ; section « Vos questions, nos réponses » juste avant le CTA final (5 objections en `<details>` natif, sans JS : prix, contrat, changement de comptable, délai, confidentialité ; faits repris de faq.html, secret professionnel = Code de déontologie des CPA art. 39-40).
+- **Vitesse mobile (lot A)** : deux polices seulement (Inter Tight et Inter ; Source Serif 4 et IBM Plex Mono retirées, `--adc-serif` et `--adc-mono` pointent vers elles) ; copies WebP des logos chargés par l'accueil (`scripts/images_web.py`, PNG d'origine gardés pour schema.org et og:image). Poids de l'accueil sur iPhone 13 : 751 Ko → 414 Ko.
 
 ## 2026-12-12 — Session 7 : retouches de Charles (KISS)
 
