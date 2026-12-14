@@ -19,7 +19,9 @@
   <meta property="og:title" content="CPA Accountant for Odoo Users in Quebec | Affaire de Chiffres">
   <meta property="og:description" content="CPA firm for Quebec SMBs with 5 to 25 employees using Odoo: bookkeeping, GST/QST, financial statements and tax, directly in your file.">
   <meta property="og:url" content="https://affairedechiffres.com/en/comptable-odoo.html">
-  <meta property="og:image" content="https://affairedechiffres.com/images/Bannière_Linked_In_ADC.png">
+  <meta property="og:image" content="https://affairedechiffres.com/images/og-affaire-de-chiffres.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="theme-color" content="#0E0E0C">
   <link rel="icon" type="image/png" href="../images/Logo_Carré_blanc_v1.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,20 +34,88 @@
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Services comptables CPA pour les utilisateurs de Odoo",
-    "serviceType": "Tenue de livres, TPS/TVQ, états financiers et fiscalité",
-    "url": "https://affairedechiffres.com/comptable-odoo.html",
-    "areaServed": { "@type": "AdministrativeArea", "name": "Québec" },
-    "audience": { "@type": "BusinessAudience", "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 5, "maxValue": 25 } },
-    "provider": { "@type": ["AccountingService", "LocalBusiness"], "name": "Affaire de Chiffres", "url": "https://affairedechiffres.com/",
-      "address": { "@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA" } }
+    "name": "CPA accounting services for Odoo users",
+    "serviceType": "Bookkeeping, GST/QST, financial statements and tax",
+    "url": "https://affairedechiffres.com/en/comptable-odoo.html",
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Québec"
+    },
+    "audience": {
+      "@type": "BusinessAudience",
+      "numberOfEmployees": {
+        "@type": "QuantitativeValue",
+        "minValue": 5,
+        "maxValue": 25
+      }
+    },
+    "provider": {
+      "@type": [
+        "AccountingService",
+        "LocalBusiness"
+      ],
+      "@id": "https://affairedechiffres.com/#cabinet",
+      "name": "Affaire de Chiffres",
+      "url": "https://affairedechiffres.com/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Montréal",
+        "addressRegion": "QC",
+        "addressCountry": "CA"
+      }
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://affairedechiffres.com/en/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Odoo accountant",
+        "item": "https://affairedechiffres.com/en/comptable-odoo.html"
+      }
+    ]
   }
   </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{ "@type": "Question", "name": "Quelle version d'Odoo utilisez-vous ?", "acceptedAnswer": { "@type": "Answer", "text": "Celle que vous utilisez. Pendant l'appel, nous regardons quels modules sont installés et comment votre comptabilité y est tenue." } }, { "@type": "Question", "name": "Dois-je changer de logiciel ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Nous travaillons dans Odoo. Si un autre outil convient mieux à votre entreprise, nous en discutons avec vous avant toute décision." } }, { "@type": "Question", "name": "Combien coûtent vos services ?", "acceptedAnswer": { "@type": "Answer", "text": "Les honoraires dépendent du volume de transactions et des services retenus. Consultez nos forfaits ou réservez un appel pour une soumission." } }]
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which Odoo version do you work with?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yours. During the call, we look at which apps are installed and how your books are kept in them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to change software?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. We work in Odoo. If another tool would suit your business better, we discuss it with you before any decision."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much do your services cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Fees depend on transaction volume and the services you choose. See our packages or book a call for a quote."
+        }
+      }
+    ]
   }
   </script>
 </head>
@@ -93,7 +163,7 @@
             <p class="adc-nuage__titre"><span data-lang="en">Cloud accounting</span></p>
             <p class="adc-nuage__intro"><span data-lang="en">We connect to your Odoo file.</span></p>
             <div class="lg-connexion__schema" aria-hidden="true">
-              <div class="lg-tuile"><img src="../images/Carrousel/odoo.svg" alt="" data-logo="Odoo" loading="lazy"><span>Odoo</span></div>
+              <div class="lg-tuile"><img src="../images/Carrousel/odoo.svg" alt="" data-logo="Odoo"><span>Odoo</span></div>
               <span class="lg-connexion__fil"></span>
               <div class="lg-tuile lg-tuile--adc"><img src="../images/Logo_Carré_blanc_v1.png" alt=""><span>Affaire de Chiffres</span></div>
             </div>

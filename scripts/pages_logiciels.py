@@ -166,7 +166,8 @@ ETAPES = [
 
 
 def tuile(l, courant=False, lien=True):
-    img = f'<img src="images/Carrousel/{l["logo"]}" alt="" data-logo="{l["cle"]}" loading="lazy">'
+    paresseux = ' loading="lazy"' if lien else ""  # tuile du hero : chargée tout de suite (LCP)
+    img = f'<img src="images/Carrousel/{l["logo"]}" alt="" data-logo="{l["cle"]}"{paresseux}>'
     contenu = f'{img}<span>{l["nom"]}</span>'
     if not lien:
         return f'<div class="lg-tuile">{contenu}</div>'
@@ -239,7 +240,9 @@ def page(l):
   <meta property="og:title" content="{titre_fr}">
   <meta property="og:description" content="{desc_fr}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{SITE}images/Bannière_Linked_In_ADC.png">
+  <meta property="og:image" content="{SITE}images/og-affaire-de-chiffres.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="theme-color" content="#0E0E0C">
   <link rel="icon" type="image/png" href="images/Logo_Carré_blanc_v1.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -257,8 +260,18 @@ def page(l):
     "url": "{url}",
     "areaServed": {{ "@type": "AdministrativeArea", "name": "Québec" }},
     "audience": {{ "@type": "BusinessAudience", "numberOfEmployees": {{ "@type": "QuantitativeValue", "minValue": 5, "maxValue": 25 }} }},
-    "provider": {{ "@type": ["AccountingService", "LocalBusiness"], "name": "Affaire de Chiffres", "url": "{SITE}",
+    "provider": {{ "@type": ["AccountingService", "LocalBusiness"], "@id": "{SITE}#cabinet", "name": "Affaire de Chiffres", "url": "{SITE}",
       "address": {{ "@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA" }} }}
+  }}
+  </script>
+  <script type="application/ld+json">
+  {{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {{ "@type": "ListItem", "position": 1, "name": "Accueil", "item": "{SITE}" }},
+      {{ "@type": "ListItem", "position": 2, "name": "Comptable {nom}", "item": "{url}" }}
+    ]
   }}
   </script>
   <script type="application/ld+json">
