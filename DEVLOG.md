@@ -4,6 +4,12 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+
+## 2026-12-16 — Session 9 : passe de déontologie (Code de déontologie des CPA, art. 91)
+
+- **faq.html** : « données hébergées sur des serveurs canadiens, chiffrées de bout en bout, 2FA par défaut » remplacé par le secret professionnel (art. 39-40) et le renvoi à la politique (fournisseurs hors Québec) ; « vraie différence dès le premier mois », « meilleurs tarifs partenaires », « coût total tout inclus », « Aucune surprise », « continuité parfaite », « Aucune interruption » retirés ou ramenés à des faits (FR, EN et balisage FAQ).
+- **forfait-complet.html** : « Service tout-inclus » → « Comptabilité, fiscalité et accompagnement » ; carte « Données au Canada, conforme Loi 25 » → « Secret professionnel ».
+
 ## 2026-12-14 — Articles : publications approuvées dans le CRM
 
 - **`scripts/articles.py`** : lit `articles/donnees/*.json` (textes approuvés par un CPA dans la page Publications du CRM, v2.33.0), génère `articles/<slug>.html` (en-tête, pied, consentement et scripts repris d'`articles.html`, chemins en `../`, données structurées Article, source officielle et mention « information générale ») et remplace la grille d'`articles.html` entre les marqueurs `ARTICLES`. Texte échappé. Ordre : `pages_logiciels.py`, `articles.py`, `generer_en.py` (qui ajoute `articles/*.html` au sitemap).
