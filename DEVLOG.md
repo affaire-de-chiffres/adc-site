@@ -10,6 +10,8 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **faq.html** : « données hébergées sur des serveurs canadiens, chiffrées de bout en bout, 2FA par défaut » remplacé par le secret professionnel (art. 39-40) et le renvoi à la politique (fournisseurs hors Québec) ; « vraie différence dès le premier mois », « meilleurs tarifs partenaires », « coût total tout inclus », « Aucune surprise », « continuité parfaite », « Aucune interruption » retirés ou ramenés à des faits (FR, EN et balisage FAQ).
 - **forfait-complet.html** : « Service tout-inclus » → « Comptabilité, fiscalité et accompagnement » ; carte « Données au Canada, conforme Loi 25 » → « Secret professionnel ».
 - **Forfaits Essentiel et Complet** (carte « Uniformiser ») : même libellé dans les deux forfaits, « Intégration technologique et accompagnement » et « États financiers annuels » (accueil et page du forfait Complet, FR et EN).
+- **forfait-complet.html** (carte « Retirer la mention ») : « Sans frais d'installation » retiré (pastille du hero et carte 02, devenue « Mois par mois »), car le Démarrage de 750 $ est facturé une fois (art. 93).
+- **Premium** (carte) : « Gestion de la trésorerie et analyse financière (FP&A) selon vos besoins ».
 
 ## 2026-12-14 — Articles : publications approuvées dans le CRM
 
