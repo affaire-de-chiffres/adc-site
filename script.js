@@ -440,7 +440,6 @@
     initialiserModale();
 
     // --- Soumission AJAX du formulaire de contact ---
-    initialiserFormulaire();
   });
 
   /* ------------------------------------------
@@ -674,63 +673,6 @@
     }
 
     requestAnimationFrame(step);
-  }
-
-  /* ------------------------------------------
-     8. FORMULAIRES (Formspree → avis à conseils@affairedechiffres.com)
-     Infolettre et demande de rendez-vous. Remplacer A_REMPLACER par
-     l'identifiant du formulaire Formspree (il n'est pas secret).
-     ------------------------------------------ */
-
-  var FORMSPREE = 'https://formspree.io/f/A_REMPLACER';
-
-  var messagesFormulaire = {
-    fr: {
-      demande: 'Merci. Votre demande nous a été transmise ; nous vous répondons dans les 24 heures ouvrables.',
-      infolettre: 'Merci. Votre inscription est enregistrée.',
-      erreur: 'L\'envoi n\'a pas fonctionné. Réessayez ou écrivez-nous à conseils@affairedechiffres.com.',
-      inactif: 'Ce formulaire n\'est pas encore activé. Écrivez-nous à conseils@affairedechiffres.com.',
-      envoi: 'Envoi en cours…',
-      champs: 'Vérifiez les champs en rouge.'
-    },
-    en: {
-      demande: 'Thank you. Your request has been sent; we reply within 24 business hours.',
-      infolettre: 'Thank you. Your subscription is recorded.',
-      erreur: 'Sending failed. Try again or email us at conseils@affairedechiffres.com.',
-      inactif: 'This form is not active yet. Email us at conseils@affairedechiffres.com.',
-      envoi: 'Sending…',
-      champs: 'Please check the fields in red.'
-    }
-  };
-
-  function initialiserFormulaire() {
-    var formulaires = document.querySelectorAll('form[data-formulaire]');
-    Array.prototype.forEach.call(formulaires, function (f) {
-      var etat = f.querySelector('.adc-form__etat');
-      var bouton = f.querySelector('[type="submit"]');
-      f.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var msgs = messagesFormulaire[langueActive] || messagesFormulaire.fr;
-        var invalides = Array.prototype.filter.call(f.querySelectorAll('[required]'), function (c) {
-          var ok = c.checkValidity() && (c.type === 'checkbox' || c.value.trim() !== '');
-          c.classList.toggle('champ-invalide', !ok);
-          return !ok;
-        });
-        if (invalides.length) { etat.textContent = msgs.champs; invalides[0].focus(); return; }
-        if (FORMSPREE.indexOf('A_REMPLACER') !== -1) { etat.textContent = msgs.inactif; return; }
-        etat.textContent = msgs.envoi;
-        bouton.disabled = true;
-        fetch(FORMSPREE, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
-          .then(function (r) {
-            if (!r.ok) throw new Error(r.status);
-            etat.textContent = msgs[f.getAttribute('data-formulaire')] || msgs.demande;
-            f.reset();
-            if (typeof gtag === 'function') gtag('event', 'formulaire_' + f.getAttribute('data-formulaire'));
-          })
-          .catch(function () { etat.textContent = msgs.erreur; })
-          .then(function () { bouton.disabled = false; });
-      });
-    });
   }
 
   /* ------------------------------------------
