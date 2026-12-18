@@ -4,6 +4,10 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-18 — Funnel simplifié : Bookings seulement
+
+- Formulaire « Ou écrivez-nous » et section Infolettre retirés de l'accueil ; gestionnaire Formspree retiré de `script.js` et styles `.adc-form*` / `.adc-infolettre*` de `home.css`. Le courriel conseils@ reste affiché.
+- Politique de confidentialité (FR, EN) : mentions des formulaires, de l'infolettre et de Formspree retirées ; date au 18 décembre 2026.
 
 ## 2026-12-16 — Session 9 : passe de déontologie (Code de déontologie des CPA, art. 91)
 

@@ -651,46 +651,8 @@ body {
   .adc-btn, .adc-btn__arrow, .adc-forfait__cta { transition: none; }
 }
 
-/* ================================================================
-   FORMULAIRES (demande de rendez-vous, infolettre) — Formspree
-   ================================================================ */
+/* Contact */
 .adc-contact__grille { align-items: start; }
-.adc-form { display: grid; gap: 14px; margin-top: 36px; max-width: 560px; }
-.adc .adc-form h3 { font-family: var(--adc-serif); font-weight: 400; font-size: 1.4rem; letter-spacing: -0.012em; }
-.adc-form__rangee { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 560px) { .adc-form__rangee { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.adc-form label { display: grid; gap: 6px; font-size: 0.84rem; font-weight: 600; color: var(--adc-encre); }
-.adc-form input[type="text"], .adc-form input[type="email"], .adc-form textarea {
-  width: 100%; padding: 12px 14px; border: 1px solid var(--adc-ligne-forte); border-radius: var(--adc-rayon);
-  background: var(--adc-blanc); font: 400 1rem/1.4 var(--adc-sans); color: var(--adc-encre);
-  transition: border-color 0.18s ease, box-shadow 0.18s ease;
-}
-.adc-form textarea { resize: vertical; min-height: 110px; }
-.adc-form input:focus, .adc-form textarea:focus { outline: none; border-color: var(--adc-encre); box-shadow: 0 0 0 3px rgba(232, 148, 58, 0.35); }
-.adc-form .champ-invalide { border-color: #B3261E !important; }
-.adc-form__mention { font-size: 0.82rem; line-height: 1.5; color: var(--adc-encre-3); }
-.adc-form__mention a { color: var(--adc-encre); }
-.adc-form .adc-btn { justify-self: start; border: 0; cursor: pointer; font: inherit; font-weight: 500; }
-.adc-form .adc-btn:disabled { opacity: 0.6; cursor: wait; }
-.adc-form__etat { min-height: 1.4em; font-size: 0.9rem; color: var(--adc-encre-2); }
-.adc-form__piege { position: absolute !important; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-.adc-form__case { display: flex !important; align-items: flex-start; gap: 12px; font-weight: 400 !important; line-height: 1.5; }
-.adc-form__case input { flex: none; width: 18px; height: 18px; margin-top: 2px; accent-color: var(--adc-ambre); }
-.adc-form__case.champ-invalide, .adc-form__case:has(.champ-invalide) span { color: #F2B8B5; }
-
-/* Infolettre : bande noire en bas de page */
-.adc-infolettre { background: var(--adc-encre); color: var(--adc-nuit-texte); border-radius: 28px 28px 0 0; }
-.adc-infolettre__grille { display: grid; gap: clamp(28px, 5vw, 64px); grid-template-columns: minmax(0, 1fr); align-items: start; }
-@media (min-width: 940px) { .adc-infolettre__grille { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); } }
-.adc .adc-infolettre h2 { color: var(--adc-blanc); }
-.adc .adc-infolettre h2 em { display: block; color: rgba(255, 255, 255, 0.55); }
-.adc-infolettre__intro { margin-top: 16px; max-width: 460px; font-size: 1.02rem; line-height: 1.6; }
-.adc-form--nuit { margin-top: 0; max-width: none; }
-.adc-form--nuit label { color: var(--adc-blanc); }
-.adc-form--nuit input[type="text"], .adc-form--nuit input[type="email"] { background: rgba(255, 255, 255, 0.06); border-color: var(--adc-nuit-ligne); color: var(--adc-blanc); }
-.adc-form--nuit input:focus { border-color: rgba(255, 255, 255, 0.6); }
-.adc-form--nuit .adc-form__case span { font-size: 0.84rem; color: var(--adc-nuit-texte); }
-.adc-form--nuit .adc-form__etat { color: var(--adc-blanc); }
 
 /* Bandeau de consentement aux témoins (consentement.js) */
 .bandeau-temoins {
