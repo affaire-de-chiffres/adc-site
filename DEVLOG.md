@@ -301,3 +301,6 @@ Tagged `[À DÉFINIR: ...]` in the code so they're easy to find:
 - GA4 + Microsoft Clarity instrumentation
 - Loi 25 cookie consent banner
 - Founder intro video
+
+## 18 déc. 2026 : pages du Claude Connector pour Intuit
+- `connecteur-quickbooks/confidentialite.html` et `conditions.html` (FR + EN, noindex, hors menu et hors sitemap) : URL exigées par Intuit (App details > EULA et politique de confidentialité) pour les clés de production du QBO Connector, déclaré « public, non listé » (choix de Charles du 18 déc.). Textes de conformité : publication sur carte.
