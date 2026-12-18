@@ -437,7 +437,7 @@
           <ul class="adc-contact__coord scroll-reveal">
             <li><span><span data-lang="fr">Courriel</span><span data-lang="en">Email</span></span><a href="mailto:conseils@affairedechiffres.com">conseils@affairedechiffres.com</a></li>
             <li><span><span data-lang="fr">Région</span><span data-lang="en">Region</span></span><span data-lang="fr">Montréal et Montérégie</span><span data-lang="en">Montréal and Montérégie</span></li>
-            <li><span><span data-lang="fr">Heures</span><span data-lang="en">Hours</span></span><span data-lang="fr">Lun – Ven, 9&nbsp;h – 17&nbsp;h (heure de l'Est)</span><span data-lang="en">Mon – Fri, 9 am – 5 pm (Eastern Time)</span></li>
+            <li><span><span data-lang="fr">Rendez-vous</span><span data-lang="en">Appointments</span></span><span data-lang="fr">Lun – Ven, 18&nbsp;h&nbsp;15 – 22&nbsp;h<br>Sam – Dim, 10&nbsp;h – 17&nbsp;h (heure de l'Est)</span><span data-lang="en">Mon – Fri, 6:15 pm – 10 pm<br>Sat – Sun, 10 am – 5 pm (Eastern Time)</span></li>
           </ul>
         </div>
         <div class="adc-rdv scroll-reveal">
@@ -635,12 +635,20 @@
       "addressRegion": "QC",
       "addressCountry": "CA"
     },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "09:00",
-      "closes": "17:00"
-    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "18:15",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    ],
     "image": "https://affairedechiffres.com/images/og-affaire-de-chiffres.png",
     "logo": "https://affairedechiffres.com/images/Logo_Square_v1.png",
     "priceRange": "$$",
