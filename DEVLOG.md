@@ -4,6 +4,11 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-19 — Responsable de la protection des renseignements personnels
+
+- Politique (accueil FR/EN, modale du forfait Complet, politique du connecteur QuickBooks) : responsable = Charles-Étienne Pilon, CPA, charles-etienne.pilon@affairedechiffres.com (Loi 25, art. 3.1 : titre et coordonnées publiés sur le site) ; date au 19 décembre 2026.
+- forfait-complet.html : la modale gardait la politique du 5 avril 2026 (consentement présumé, aucun bandeau) ; remplacée par le texte à jour de l'accueil.
+
 ## 2026-12-18 — Funnel simplifié : Bookings seulement
 
 - Formulaire « Ou écrivez-nous » et section Infolettre retirés de l'accueil ; gestionnaire Formspree retiré de `script.js` et styles `.adc-form*` / `.adc-infolettre*` de `home.css`. Le courriel conseils@ reste affiché.
