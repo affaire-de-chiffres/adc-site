@@ -40,7 +40,7 @@ PAGES = {
 }
 for f, nom in LOGICIELS.items():
     PAGES[f] = (f"CPA Accountant for {nom} Users in Quebec | Affaire de Chiffres",
-                f"CPA firm for Quebec SMBs with 5 to 25 employees using {nom}: bookkeeping, GST/QST, "
+                f"CPA firm for Quebec entrepreneurs and businesses using {nom}: bookkeeping, GST/QST, "
                 "financial statements and tax, directly in your file.")
 
 

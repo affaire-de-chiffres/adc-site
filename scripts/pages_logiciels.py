@@ -1,4 +1,4 @@
-"""Génère une page par logiciel comptable (référencement, ICP : PME du Québec de 5 à 25 employés).
+"""Génère une page par logiciel comptable (référencement, ICP : entrepreneurs et entreprises du Québec).
 
 Usage : python3 scripts/pages_logiciels.py   (réécrit comptable-*.html à la racine)
 
@@ -178,7 +178,7 @@ def page(l):
     nom, fichier = l["nom"], l["fichier"]
     url = f"{SITE}{fichier}.html"
     titre_fr = f"Comptable CPA {nom} pour PME au Québec | Affaire de Chiffres"
-    desc_fr = (f"CPA pour les PME du Québec de 5 à 25 employés qui utilisent {nom} : tenue de livres, "
+    desc_fr = (f"CPA pour les entrepreneurs et entreprises du Québec qui utilisent {nom} : tenue de livres, "
                "TPS/TVQ, états financiers et fiscalité, directement dans votre fichier.")
     (t_fr, t_en), (d_fr, d_en) = l["tache"]
     cartes = [f"""          <article class="lg-carte lg-carte--vedette scroll-reveal">
@@ -312,8 +312,8 @@ def page(l):
         <div class="adc-hero__texte">
           <h1 class="adc-hero__titre lg-hero__titre adc-anim" style="--d:.08s">{b(f"Comptable CPA pour les PME <em>qui utilisent {nom}.</em>", f"CPA accountant for SMBs <em>using {nom}.</em>")}</h1>
           <p class="adc-hero__sous-titre adc-anim" style="--d:.16s">{b(
-              f"Nous accompagnons les PME du Québec de 5 à 25 employés qui tiennent leur comptabilité dans {nom}. Nous travaillons directement dans votre fichier : vous gardez votre logiciel, vos données et votre accès.",
-              f"We support Quebec SMBs with 5 to 25 employees that keep their books in {nom}. We work directly in your file: you keep your software, your data and your access.")}</p>
+              f"Nous accompagnons les entrepreneurs et entreprises du Québec qui tiennent leur comptabilité dans {nom}. Nous travaillons directement dans votre fichier : vous gardez votre logiciel, vos données et votre accès.",
+              f"We support Quebec entrepreneurs and businesses that keep their books in {nom}. We work directly in your file: you keep your software, your data and your access.")}</p>
           <div class="adc-hero__cta adc-anim" style="--d:.24s">
             <a href="{BOOKINGS}" target="_blank" rel="noopener noreferrer" class="adc-btn" data-event="logiciel_cta_click">{b("Réserver un appel de 30 minutes", "Book a 30-minute call")}{FLECHE}</a>
             <p class="adc-cta-note">{b("Sans frais · Sans engagement · Réponse en 24&nbsp;h ouvrables", "No charge · No commitment · Reply within 24 business hours")}</p>
