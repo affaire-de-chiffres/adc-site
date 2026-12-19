@@ -4,6 +4,10 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-19 — Responsable sans nom
+
+- Politique (accueil FR/EN, modale du forfait Complet, connecteur QuickBooks) : nom du responsable retiré à la demande de Charles ; titre + conseils@ publiés, « Le nom du responsable est communiqué sur demande » (Loi 25, art. 3.1 : titre et coordonnées, le nom n'est pas exigé).
+
 ## 2026-12-19 — Politique de la page du forfait Complet
 
 - forfait-complet.html : la modale gardait la politique du 5 avril 2026 (consentement présumé, aucun bandeau) ; remplacée par le texte à jour de l'accueil (responsable : Luc Pilon, CPA, conseils@, à la demande de Charles).
