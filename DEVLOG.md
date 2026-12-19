@@ -4,6 +4,12 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-19 — Suites de la revue de code (SI2, SI3, SI4)
+
+- **SI2** : `admin-affilies.html` retiré du dépôt public (authentification côté navigateur, mot de passe par défaut en clair).
+- **SI3** : polices Inter et Inter Tight auto-hébergées (`fonts/`, latin et latin-ext, SIL OFL 1.1) ; plus aucune requête vers Google Fonts avant le consentement (toutes les pages et `pages_logiciels.py`).
+- **SI4** (Code de déontologie des CPA, art. 91) : forfait-complet.html, « conforme Loi 25 » retiré de la statistique, « Temps de réponse garanti » → « Délai de réponse visé (jours ouvrables) », carte 01 → « Une personne vous répond » / « Nous visons une réponse en 24 h ouvrables » ; faq.html, « garantit la continuité » et « garantie de réponse » reformulés (texte et balisage).
+
 ## 2026-12-19 — Notes Markdown non publiées
 
 - `_config.yml` : GitHub Pages (Jekyll, avec le module « optional front matter ») publiait les `.md` du dépôt comme pages du domaine (ex. `/DEVLOG.html`). `CLAUDE.md`, `DEVLOG.md`, `SUPERPLAN.md`, `articles/donnees/LISEZMOI.md` et `scripts/` sont exclus de la publication ; ils restent lisibles dans le dépôt public.
