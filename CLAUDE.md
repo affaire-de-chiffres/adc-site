@@ -6,7 +6,7 @@ Site public d'Affaire de Chiffres (affairedechiffres.com), HTML statique publié
 
 ## Contexte commun
 
-Les règles communes du cabinet sont dans `../adc-stack/CLAUDE.md` quand ce dépôt est cloné à côté. Rappels qui valent même sans lui : français québécois, explications impartiales et sources citées ; textes de conformité (politique, consentement) et toute fusion (= publication) sur carte de Charles.
+Les règles communes du cabinet sont dans `../adc-stack/CLAUDE.md` quand ce dépôt est cloné à côté. Rappels qui valent même sans lui : français québécois, explications impartiales et sources citées ; textes de conformité (politique, consentement, allégations au sens du Code de déontologie) sur carte de Charles. Les fusions (= publications) sont automatiques après une revue de code dont les correctifs sont appliqués (choix de Charles, 19 déc. 2026).
 
 ## Commandes
 
