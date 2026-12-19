@@ -4,6 +4,11 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-19 — Revue des commits du 18-19 déc. : code mort retiré
+
+- `script.js` : mise à jour des placeholders et du select de service des anciens formulaires, pré-remplissage du service par l'adresse (`#contact?service=`) et calculateur d'économies (ROI) retirés : aucun élément visé n'existe dans les pages.
+- `styles.css` : règles de validation des formulaires (`.champ-erreur`, `.champ-invalide`, `.champs-obligatoires`) retirées.
+
 ## 2026-12-19 — Suites de la revue de code (SI2, SI3, SI4)
 
 - **SI2** : `admin-affilies.html` retiré du dépôt public (authentification côté navigateur, mot de passe par défaut en clair).

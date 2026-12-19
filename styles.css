@@ -1283,31 +1283,6 @@ p {
   color: var(--couleur-or-doux);
 }
 
-/* Erreurs de validation inline */
-.champ-erreur {
-  display: none;
-  color: #f87171;
-  font-size: 0.78rem;
-  margin-top: 5px;
-  line-height: 1.4;
-}
-
-.champ-erreur.visible {
-  display: block;
-}
-
-.champ-invalide {
-  border-color: #ef4444 !important;
-  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2) !important;
-}
-
-.champs-obligatoires {
-  color: #808080;
-  font-size: 0.75rem;
-  margin-top: 12px;
-  text-align: center;
-}
-
 /* Messages de confirmation / erreur du formulaire */
 .form-message {
   margin-top: 16px;
