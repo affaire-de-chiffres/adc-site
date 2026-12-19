@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll) : site HTML statique.
+# Les notes de travail en Markdown restent dans le dépôt mais ne sont pas
+# publiées comme pages du site.
+exclude:
+  - CLAUDE.md
+  - DEVLOG.md
+  - SUPERPLAN.md
+  - articles/donnees/LISEZMOI.md
+  - scripts/

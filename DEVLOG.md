@@ -4,6 +4,10 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-19 — Notes Markdown non publiées
+
+- `_config.yml` : GitHub Pages (Jekyll, avec le module « optional front matter ») publiait les `.md` du dépôt comme pages du domaine (ex. `/DEVLOG.html`). `CLAUDE.md`, `DEVLOG.md`, `SUPERPLAN.md`, `articles/donnees/LISEZMOI.md` et `scripts/` sont exclus de la publication ; ils restent lisibles dans le dépôt public.
+
 ## 2026-12-19 — Responsable sans nom
 
 - Politique (accueil FR/EN, modale du forfait Complet, connecteur QuickBooks) : nom du responsable retiré à la demande de Charles ; titre + conseils@ publiés, « Le nom du responsable est communiqué sur demande » (Loi 25, art. 3.1 : titre et coordonnées, le nom n'est pas exigé).
