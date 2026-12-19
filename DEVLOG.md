@@ -4,6 +4,10 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-19 — Clientèle : entrepreneurs et entreprises du Québec
+
+- Demande de Charles : le nombre d'employés (« 5 à 25 ») est retiré ; « les entrepreneurs et entreprises du Québec » / « Quebec entrepreneurs and businesses » dans le hero de l'accueil, la page rendez-vous et les pages par logiciel (descriptions et hero, via `pages_logiciels.py` et `generer_en.py`).
+
 ## 2026-12-19 — Revue des commits du 18-19 déc. : code mort retiré
 
 - `script.js` : mise à jour des placeholders et du select de service des anciens formulaires, pré-remplissage du service par l'adresse (`#contact?service=`) et calculateur d'économies (ROI) retirés : aucun élément visé n'existe dans les pages.
