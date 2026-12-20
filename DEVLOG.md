@@ -7,6 +7,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 ## 2026-12-19 — Clientèle : entrepreneurs et entreprises du Québec
 
 - Demande de Charles : le nombre d'employés (« 5 à 25 ») est retiré ; « les entrepreneurs et entreprises du Québec » / « Quebec entrepreneurs and businesses » dans le hero de l'accueil, la page rendez-vous et les pages par logiciel (descriptions et hero, via `pages_logiciels.py` et `generer_en.py`).
+- Revue de code (sous-agent) : restes corrigés. JSON-LD des pages par logiciel (`audience` : `audienceType` au lieu de 5 à 25 employés, traduit en anglais), descriptions de l'accueil (meta, og, twitter, AccountingService) et de rendez-vous.html, FAQ (« 1 à 25 employés » retiré). Les titres gardent « PME » (mot-clé de recherche).
 
 ## 2026-12-19 — Revue des commits du 18-19 déc. : code mort retiré
 

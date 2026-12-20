@@ -257,7 +257,7 @@ def page(l):
     "serviceType": "Tenue de livres, TPS/TVQ, états financiers et fiscalité",
     "url": "{url}",
     "areaServed": {{ "@type": "AdministrativeArea", "name": "Québec" }},
-    "audience": {{ "@type": "BusinessAudience", "numberOfEmployees": {{ "@type": "QuantitativeValue", "minValue": 5, "maxValue": 25 }} }},
+    "audience": {{ "@type": "BusinessAudience", "audienceType": "Entrepreneurs et entreprises du Québec" }},
     "provider": {{ "@type": ["AccountingService", "LocalBusiness"], "@id": "{SITE}#cabinet", "name": "Affaire de Chiffres", "url": "{SITE}",
       "address": {{ "@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA" }} }}
   }}
