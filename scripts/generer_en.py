@@ -32,7 +32,7 @@ LOGICIELS = {
 # page : (titre EN, description EN)
 PAGES = {
     "index.html": ("CPA Accountant for Quebec SMBs | Affaire de Chiffres",
-                   "CPA firm for Quebec SMBs using QuickBooks Online, Acomba GO, Sage, Odoo or Xero: bookkeeping, GST/QST, financial statements and tax."),
+                   "CPA firm for Quebec entrepreneurs and businesses using QuickBooks Online, Acomba GO, Sage, Odoo or Xero: bookkeeping, GST/QST, financial statements and tax."),
     "faq.html": ("FAQ | Affaire de Chiffres — CPA firm in Montréal",
                  "Frequently asked questions — Affaire de Chiffres, CPA firm in Montréal. Answers about our packages, onboarding, data security and migration."),
     "articles.html": ("Articles | Affaire de Chiffres — CPA firm in Montréal",
@@ -110,6 +110,8 @@ def donnees_en(html, page):
             d["name"] = f"CPA accounting services for {LOGICIELS[page]} users"
             d["serviceType"] = "Bookkeeping, GST/QST, financial statements and tax"
             d["url"] = url(page, True)
+            if "audience" in d:
+                d["audience"]["audienceType"] = "Quebec entrepreneurs and businesses"
         elif t == "BreadcrumbList":
             d["itemListElement"][0].update(name="Home", item=url("index.html", True))
             d["itemListElement"][-1].update(name=f"{LOGICIELS.get(page, page)} accountant", item=url(page, True))
