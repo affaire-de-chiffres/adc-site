@@ -10,6 +10,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 - **Politique** (accueil FR/EN, forfait Complet) : sections 4 et 5, communication à Meta, usages et conservation.
 - **Page des publicités** : bandeau à droite sur ordinateur et, sous 900 px, dans la page sous le bouton de réservation, pour ne pas le cacher.
 - **Retrait** : un refus fait dans un autre onglet, ou avant un retour par le bouton Précédent, décharge aussi les scripts et efface les témoins.
+- Politique, section 4 : accord à Google Analytics décrit sans nommer un bouton précis (approuvé par Charles).
 
 ## 2026-12-21 — Page rendez-vous : titre sans emphase sur le CPA
 
