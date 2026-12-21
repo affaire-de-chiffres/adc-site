@@ -4,12 +4,12 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
-## 2026-12-21 — Mesure des réservations venant des publicités (pixel encore inactif)
+## 2026-12-21 — Mesure des réservations venant des publicités
 
 - **rendez-vous.html** : le code de l'annonce (`utm_content`, sinon `utm_campaign`) est joint à la réservation par le paramètre `RefID` de Microsoft Bookings (documenté par Microsoft ; caractères permis : lettres, chiffres, `_`, `-`). Il ressort dans la colonne « Tracking data » de l'export Bookings. Bookings n'offre ni redirection ni signal de confirmation à la page : la réservation confirmée se compte dans l'export, pas dans Meta.
 - **consentement.js** : un choix par fin (Loi sur le privé, art. 8.1 et 14). Le pixel Meta a son propre accord et n'est chargé que sur la page des publicités (`<html data-pixel-pub>`) ; les autres pages gardent le bandeau Google Analytics, sans nouvelle consultation. `autoConfig` désactivé : visite et ouverture du calendrier seulement.
 - **Politique** (accueil FR/EN, forfait Complet) : sections 2 à 5, nom de l'annonce joint à la réservation et communication à Meta.
-- Avant la mise en ligne : textes approuvés par Charles, identifiant du pixel dans `META`.
+- Pixel : ensemble de données « ADC-ads » (2699167333933799), correspondance avancée désactivée. Avant la mise en ligne : textes approuvés par Charles et évaluation de l'art. 17 consignée.
 
 ## 2026-12-19 — Clientèle : entrepreneurs et entreprises du Québec
 

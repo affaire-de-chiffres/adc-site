@@ -7,7 +7,7 @@
    (localStorage) et se modifie par tout lien [data-temoins].
    Chargé par toutes les pages publiques, à la place du code gtag.
 
-   Pixel Meta : INACTIF tant que META vaut 'A_REMPLACER'. Une fois
+   Pixel Meta : inactif si META n'est pas un identifiant numérique. Une fois
    l'identifiant inscrit, il n'est chargé que sur la page des publicités
    (<html data-pixel-pub>, rendez-vous.html) et après un accord distinct
    de celui de Google Analytics : le consentement est demandé pour chaque
@@ -17,7 +17,7 @@
 (function () {
   'use strict';
   var GA = 'G-VJ7J8CYD5E';
-  var META = 'A_REMPLACER';
+  var META = '2699167333933799';
   var META_ACTIF = /^[0-9]{10,20}$/.test(META);
   // Une clé par fin : ajouter Meta ne redemande pas l'accord déjà donné ou refusé pour Google Analytics.
   var FINS = {
