@@ -6,7 +6,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ## 2026-12-21 — Page rendez-vous : section « En 30 minutes » retirée
 
-- Demandes de Charles : section retirée de `rendez-vous.html`, avec son style ; bouton « Afficher le calendrier » en noir à texte orange, police +2 pt.
+- Demandes de Charles : section retirée de `rendez-vous.html`, avec son style ; bouton « Afficher le calendrier » en noir à texte orange, police +2 pt ; ligne « Appel-vidéo de 30 minutes · Sans frais · Sans engagement » retirée sous le bouton du hero.
 
 ## 2026-12-21 — Réservations suivies par annonce (Microsoft Bookings)
 
