@@ -130,8 +130,8 @@
     b.setAttribute('role', 'region');
     b.setAttribute('aria-label', t.politique);
     b.innerHTML =
-      '<p>' + (avecPub ? t.textePub : t.texte) + ' <a href="' + lienPolitique + '"' + (lienPolitique === '#' ? ' data-ouvrir-politique' : '') + '>' + t.politique + '</a></p>' +
-      (avecPub ? caseFin('mesure') + caseFin('pub') : '') +
+      '<p>' + (avecPub ? t.textePub + '</p>' + caseFin('mesure') + caseFin('pub') + '<p class="bandeau-temoins__lien">' : t.texte + ' ') +
+      '<a href="' + lienPolitique + '"' + (lienPolitique === '#' ? ' data-ouvrir-politique' : '') + '>' + t.politique + '</a></p>' +
       '<div class="bandeau-temoins__boutons">' +
       '<button type="button" data-choix="refuse">' + (avecPub ? t.toutRefuser : t.refuser) + '</button>' +
       '<button type="button" data-choix="accepte">' + (avecPub ? t.toutAccepter : t.accepter) + '</button>' +

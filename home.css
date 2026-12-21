@@ -666,6 +666,7 @@ body {
 @media (min-width: 900px) { [data-pixel-pub] .bandeau-temoins { left: auto; right: 16px; } }
 .bandeau-temoins__fin { display: flex; gap: 10px; align-items: flex-start; margin-top: 12px; cursor: pointer; }
 .bandeau-temoins__fin input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--adc-ambre); }
+.bandeau-temoins__lien { margin-top: 10px; }
 .bandeau-temoins__boutons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
 .bandeau-temoins button {
   min-height: 42px; border-radius: 6px; font: 500 0.9rem var(--adc-sans, Arial, sans-serif); cursor: pointer;
