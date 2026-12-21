@@ -30,7 +30,7 @@
       texte: 'Nous utilisons Google Analytics pour mesurer la fréquentation du site. Ces témoins ne sont activés que si vous les acceptez.',
       textePub: 'Témoins désactivés par défaut. Acceptez-vous qu\'ils servent à :',
       mesure: 'Mesurer la fréquentation du site (Google Analytics)',
-      pub: 'Mesurer nos publicités Facebook et Instagram (pixel Meta). Meta peut associer votre visite à votre compte.',
+      pub: 'Mesurer nos publicités Facebook et Instagram (pixel Meta). Meta peut associer votre visite à votre compte et s\'en servir pour personnaliser des publicités.',
       accepter: 'Accepter', refuser: 'Refuser', toutAccepter: 'Tout accepter', toutRefuser: 'Tout refuser',
       choisir: 'Enregistrer mes choix', politique: 'Politique de confidentialité'
     },
@@ -38,7 +38,7 @@
       texte: 'We use Google Analytics to measure site traffic. These cookies are only turned on if you accept them.',
       textePub: 'Cookies are off by default. Do you accept their use to:',
       mesure: 'Measure site traffic (Google Analytics)',
-      pub: 'Measure our Facebook and Instagram ads (Meta pixel). Meta may link your visit to your account.',
+      pub: 'Measure our Facebook and Instagram ads (Meta pixel). Meta may link your visit to your account and use it to personalize ads.',
       accepter: 'Accept', refuser: 'Decline', toutAccepter: 'Accept all', toutRefuser: 'Decline all',
       choisir: 'Save my choices', politique: 'Privacy policy'
     }
