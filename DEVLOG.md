@@ -4,6 +4,13 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-21 — Pixel Meta activé sur la page des publicités, avec accord distinct
+
+- **consentement.js** : un choix par fin (Loi sur le privé, art. 8.1 et 14). Le pixel Meta (ensemble de données ADC-ads) a sa propre case, non cochée, et n'est chargé que sur `rendez-vous.html` (`<html data-pixel-pub>`) après l'accord ; les autres pages gardent le bandeau Google Analytics, sans nouvelle consultation. `autoConfig` désactivé : visite et ouverture du calendrier seulement.
+- **Politique** (accueil FR/EN, forfait Complet) : sections 4 et 5, communication à Meta, usages et conservation.
+- **Page des publicités** : bandeau à droite sur ordinateur et, sous 900 px, dans la page sous le bouton de réservation, pour ne pas le cacher.
+- **Retrait** : un refus fait dans un autre onglet, ou avant un retour par le bouton Précédent, décharge aussi les scripts et efface les témoins.
+
 ## 2026-12-21 — Page rendez-vous : titre sans emphase sur le CPA
 
 - Choix de Charles (carte) : « prise en charge par une équipe branchée et techno. »
