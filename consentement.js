@@ -96,24 +96,44 @@
     return l === 'en' ? 'en' : 'fr';
   }
 
+  function estCharge(fin) { return !!(fin === 'mesure' ? window.__adcGA : window.fbq); }
+  function effacerFin(fin) { effacerTemoins(fin === 'mesure' ? /^_ga/ : /^_fb[pc]$/); }
+
   // choix : { mesure: true|false, pub: true|false } ; une fin absente du bandeau garde son choix.
   function enregistrer(choix) {
+    var fins = Object.keys(choix);
     var recharger = false;
-    Object.keys(choix).forEach(function (fin) {
-      var oui = choix[fin];
+    fins.forEach(function (fin) {
       try {
         localStorage.setItem(FINS[fin].cle, JSON.stringify({
-          choix: oui ? 'accepte' : 'refuse', version: FINS[fin].version, date: new Date().toISOString()
+          choix: choix[fin] ? 'accepte' : 'refuse', version: FINS[fin].version, date: new Date().toISOString()
         }));
-      } catch (e) {}
-      if (oui) { if (fin === 'mesure') chargerGA(); else chargerMeta(); return; }
-      effacerTemoins(fin === 'mesure' ? /^_ga/ : /^_fb[pc]$/);
-      if (fin === 'mesure' ? window.__adcGA : window.fbq) recharger = true;
+      } catch (e) {
+        // Écriture impossible : ne jamais laisser un ancien accord survivre à un refus.
+        if (!choix[fin]) { try { localStorage.removeItem(FINS[fin].cle); } catch (e2) {} }
+      }
+      if (choix[fin]) return;
+      effacerFin(fin);
+      if (estCharge(fin)) recharger = true;
     });
-    if (recharger) location.reload(); // décharge GA ou Meta si on retire l'accord
+    // Retrait d'un accord : recharger décharge GA ou Meta ; ce qui est accepté se charge au retour.
+    if (recharger) { location.reload(); return; }
+    fins.forEach(function (fin) {
+      if (choix[fin]) { if (fin === 'mesure') chargerGA(); else chargerMeta(); }
+    });
   }
 
-  function afficherBandeau() {
+  // Retrait fait dans un autre onglet, ou avant un retour par le bouton Précédent.
+  // Seul un refus enregistré compte : un choix illisible (localStorage bloqué) ne recharge rien.
+  function appliquerRetrait() {
+    var retirees = Object.keys(FINS).filter(function (fin) { return estCharge(fin) && lireChoix(fin) === 'refuse'; });
+    if (!retirees.length) return;
+    retirees.forEach(effacerFin);
+    location.reload();
+  }
+
+  // dansLeFlux : sous le bouton de réservation (petit écran) plutôt que fixe, pour ne pas le cacher.
+  function afficherBandeau(dansLeFlux) {
     var ancien = document.getElementById('bandeau-temoins');
     if (ancien) ancien.remove();
     var t = TEXTES[langue()];
@@ -126,7 +146,8 @@
     var lienPolitique = document.getElementById('modale-politique') ? '#' : 'index.html#confidentialite';
     var b = document.createElement('div');
     b.id = 'bandeau-temoins';
-    b.className = 'bandeau-temoins';
+    var ancre = dansLeFlux ? document.querySelector('.adc-hero__cta') : null;
+    b.className = 'bandeau-temoins' + (ancre ? ' bandeau-temoins--flux' : '');
     b.setAttribute('role', 'region');
     b.setAttribute('aria-label', t.politique);
     b.innerHTML =
@@ -154,18 +175,28 @@
         window.adcOuvrirPolitique();
       }
     });
-    document.body.appendChild(b);
+    if (ancre) ancre.insertAdjacentElement('afterend', b);
+    else document.body.appendChild(b);
   }
 
   function initialiser() {
+    // Un script encore actif au moment d'un retrait peut récrire un témoin : on efface de nouveau.
+    Object.keys(FINS).forEach(function (fin) { if (lireChoix(fin) === 'refuse') effacerFin(fin); });
     if (lireChoix('mesure') === 'accepte') chargerGA();
     if (lireChoix('pub') === 'accepte') chargerMeta();
-    if (lireChoix('mesure') === null || (PAGE_PUB && lireChoix('pub') === null)) afficherBandeau();
+    if (lireChoix('mesure') === null || (PAGE_PUB && lireChoix('pub') === null)) {
+      afficherBandeau(PAGE_PUB && !window.matchMedia('(min-width: 900px)').matches);
+    }
     document.addEventListener('click', function (e) {
       if (e.target.closest('[data-temoins]')) { e.preventDefault(); afficherBandeau(); return; }
       // Changement de langue : le bandeau ouvert suit la nouvelle langue
-      if (e.target.closest('[data-langue]') && document.getElementById('bandeau-temoins')) setTimeout(afficherBandeau, 0);
+      var ouvert = document.getElementById('bandeau-temoins');
+      if (ouvert && e.target.closest('[data-langue]')) {
+        setTimeout(function () { afficherBandeau(ouvert.classList.contains('bandeau-temoins--flux')); }, 0);
+      }
     });
+    window.addEventListener('storage', appliquerRetrait);
+    window.addEventListener('pageshow', function (e) { if (e.persisted) appliquerRetrait(); });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initialiser);
