@@ -4,6 +4,10 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-21 — Page rendez-vous : section « En 30 minutes » retirée
+
+- Demandes de Charles : section retirée de `rendez-vous.html`, avec son style ; bouton « Afficher le calendrier » en noir à texte orange, police +2 pt.
+
 ## 2026-12-21 — Réservations suivies par annonce (Microsoft Bookings)
 
 - **rendez-vous.html** : le code de l'annonce (`utm_content`, sinon `utm_campaign`) est joint à la réservation par le paramètre `RefID` de Microsoft Bookings (documenté par Microsoft ; caractères permis : lettres, chiffres, `_`, `-`). Il ressort dans la colonne « Tracking data » de l'export Bookings. Aucun témoin ni envoi à Meta : le code nomme l'annonce, pas la personne.

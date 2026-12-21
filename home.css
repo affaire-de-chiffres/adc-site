@@ -693,10 +693,8 @@ body {
 .rv { background: var(--adc-papier); }
 .rv-hero { padding-top: clamp(24px, 3vw, 36px); }
 .rv-logo { display: block; width: 140px; height: auto; margin-bottom: clamp(32px, 5vw, 64px); }
-.rv-appel { background: var(--adc-papier); }
-.rv-appel h2 em, .rv-fin h2 em { display: block; }
-.rv-appel__liste { margin-top: 24px; max-width: 640px; font-size: 1.05rem; }
-.rv-reserver { background: var(--adc-papier-2); }
+.rv-fin h2 em { display: block; }
+.rv-reserver { background: var(--adc-papier); }
 .rv-calendrier {
   margin-top: 24px;
   padding: clamp(24px, 3vw, 40px);
@@ -709,6 +707,8 @@ body {
   gap: 16px;
 }
 .rv-calendrier p { color: var(--adc-encre-3); font-size: 0.95rem; }
+.rv-calendrier .adc-btn { background: var(--adc-encre); color: var(--adc-ambre); border: 0; font-size: calc(0.95rem + 2pt); }
+.rv-calendrier .adc-btn:hover { background: var(--adc-encre-2); }
 .rv-calendrier__onglet { font-size: 0.9rem; color: var(--adc-encre); text-underline-offset: 4px; }
 .rv-calendrier--ouvert { padding: 0 0 16px; overflow: hidden; }
 .rv-calendrier--ouvert .rv-calendrier__onglet { margin-left: 20px; }
