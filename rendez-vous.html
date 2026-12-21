@@ -153,6 +153,15 @@
   (function () {
     var URL_BOOKINGS = 'https://outlook.office.com/book/ConsultationGratuite30Minutes@affairedechiffres.com/?ismsaljsauthenabled';
     var boite = document.getElementById('rv-calendrier');
+    // Code de l'annonce (utm_content, sinon utm_campaign) joint à la réservation par le paramètre RefID de
+    // Bookings : il ressort dans la colonne « Tracking data » de l'export. Il nomme l'annonce, pas la personne.
+    var params = new URLSearchParams(location.search);
+    function codeAnnonce(nom) { return (params.get(nom) || '').replace(/[^0-9A-Za-z_-]/g, '').slice(0, 64); }
+    var annonce = codeAnnonce('utm_content') || codeAnnonce('utm_campaign');
+    if (annonce) {
+      URL_BOOKINGS += '&RefID=' + annonce;
+      boite.querySelector('.rv-calendrier__onglet').href = URL_BOOKINGS;
+    }
     function ouvrir(e) {
       e.preventDefault();
       if (!boite.querySelector('iframe')) {

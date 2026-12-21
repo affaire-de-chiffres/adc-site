@@ -4,6 +4,12 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-21 — Réservations suivies par annonce (Microsoft Bookings)
+
+- **rendez-vous.html** : le code de l'annonce (`utm_content`, sinon `utm_campaign`) est joint à la réservation par le paramètre `RefID` de Microsoft Bookings (documenté par Microsoft ; caractères permis : lettres, chiffres, `_`, `-`). Il ressort dans la colonne « Tracking data » de l'export Bookings. Aucun témoin ni envoi à Meta : le code nomme l'annonce, pas la personne.
+- **Politique** (accueil FR/EN, forfait Complet) : sections 2 et 3, nom de l'annonce joint à la réservation.
+- Le pixel Meta reste inactif (`consentement.js` inchangé).
+
 ## 2026-12-19 — Clientèle : entrepreneurs et entreprises du Québec
 
 - Demande de Charles : le nombre d'employés (« 5 à 25 ») est retiré ; « les entrepreneurs et entreprises du Québec » / « Quebec entrepreneurs and businesses » dans le hero de l'accueil, la page rendez-vous et les pages par logiciel (descriptions et hero, via `pages_logiciels.py` et `generer_en.py`).
