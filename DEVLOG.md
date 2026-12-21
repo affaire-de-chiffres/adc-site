@@ -4,6 +4,10 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-21 — Page rendez-vous : titre sans emphase sur le CPA
+
+- Choix de Charles (carte) : « prise en charge par une équipe branchée et techno. »
+
 ## 2026-12-21 — Page rendez-vous : section « En 30 minutes » retirée
 
 - Demandes de Charles : section retirée de `rendez-vous.html`, avec son style ; bouton « Afficher le calendrier » en noir à texte orange, police +2 pt ; ligne « Appel-vidéo de 30 minutes · Sans frais · Sans engagement » retirée sous le bouton du hero.
