@@ -8,7 +8,7 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 - **rendez-vous.html** : le code de l'annonce (`utm_content`, sinon `utm_campaign`) est joint à la réservation par le paramètre `RefID` de Microsoft Bookings (documenté par Microsoft ; caractères permis : lettres, chiffres, `_`, `-`). Il ressort dans la colonne « Tracking data » de l'export Bookings. Aucun témoin ni envoi à Meta : le code nomme l'annonce, pas la personne.
 - **Politique** (accueil FR/EN, forfait Complet) : sections 2 et 3, nom de l'annonce joint à la réservation.
-- Le pixel Meta reste inactif (`consentement.js` inchangé) : activation reportée après l'évaluation de l'art. 17 (choix de Charles).
+- Le pixel Meta reste inactif (`consentement.js` inchangé).
 
 ## 2026-12-19 — Clientèle : entrepreneurs et entreprises du Québec
 
