@@ -4,6 +4,12 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-23 : détection des secrets (KS-04)
+
+- Flux `.github/workflows/securite.yml` : gitleaks (dossier et historique) à chaque poussée et PR ; refus d'un nom d'hôte interne ou d'une adresse privée. Contenu du site inchangé.
+- `.gitleaksignore` : un faux positif (lien d'affiliation public).
+- Le flux détecte après la poussée ; il ne la bloque pas. Le blocage à la poussée est un réglage GitHub.
+
 ## 2026-12-23 — Provenance de chaque réservation et programme d'affiliation retiré
 
 - **Provenance** : chaque lien Bookings du site porte un `RefID` qui nomme la page (`SITE_accueil`, `SITE_en_accueil`, `SITE_comptable-sage`, etc.), lu dans la colonne « Tracking data » de l'export Bookings. `rendez-vous.html` garde le code de l'annonce ou du lien (`utm_content`), sinon `SITE_rendez-vous`. Aucun témoin ni nouveau script.
