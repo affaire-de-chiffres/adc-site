@@ -180,6 +180,8 @@
   }
 
   function initialiser() {
+    // Ancien code d'affiliation (script retiré le 23 déc. 2026) : effacé du navigateur. À retirer à l'été 2027.
+    try { localStorage.removeItem('adc_affiliate'); } catch (e) {}
     // Un script encore actif au moment d'un retrait peut récrire un témoin : on efface de nouveau.
     Object.keys(FINS).forEach(function (fin) { if (lireChoix(fin) === 'refuse') effacerFin(fin); });
     if (lireChoix('mesure') === 'accepte') chargerGA();

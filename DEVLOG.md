@@ -4,6 +4,12 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
+## 2026-12-23 — Provenance de chaque réservation et programme d'affiliation retiré
+
+- **Provenance** : chaque lien Bookings du site porte un `RefID` qui nomme la page (`SITE_accueil`, `SITE_en_accueil`, `SITE_comptable-sage`, etc.), lu dans la colonne « Tracking data » de l'export Bookings. `rendez-vous.html` garde le code de l'annonce ou du lien (`utm_content`), sinon `SITE_rendez-vous`. Aucun témoin ni nouveau script.
+- **Politique** (accueil FR/EN, forfait Complet) : sections 2 et 3, la page ou le lien est joint à la réservation, et non seulement l'annonce.
+- **Programme d'affiliation retiré** (choix de Charles) : `devenir-affilie.html`, périmée, redirige vers l'accueil ; `affiliate.js` est supprimé, avec son événement GA4 `booking_click` (le `RefID` mesure les réservations), et `consentement.js` efface l'ancien code gardé dans le navigateur.
+
 ## 2026-12-21 — Pixel Meta activé sur la page des publicités, avec accord distinct
 
 - **consentement.js** : un choix par fin (Loi sur le privé, art. 8.1 et 14). Le pixel Meta (ensemble de données ADC-ads) a sa propre case, non cochée, et n'est chargé que sur `rendez-vous.html` (`<html data-pixel-pub>`) après l'accord ; les autres pages gardent le bandeau Google Analytics, sans nouvelle consultation. `autoConfig` désactivé : visite et ouverture du calendrier seulement.

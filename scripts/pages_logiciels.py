@@ -11,6 +11,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 BOOKINGS = "https://outlook.office.com/book/ConsultationGratuite30Minutes@affairedechiffres.com/?ismsaljsauthenabled"
+# RefID : page d'où vient la réservation (colonne « Tracking data » de l'export Bookings).
 SITE = "https://affairedechiffres.com/"
 
 # Icônes au trait (24 x 24), sans cadre
@@ -297,7 +298,7 @@ def page(l):
           <span class="langue-separateur">|</span>
           <button type="button" class="btn-langue" id="btn-en" data-langue="en" aria-label="Switch to English">EN</button>
         </div>
-        <a href="{BOOKINGS}" target="_blank" rel="noopener noreferrer" class="adc-nav-cta" data-event="nav_cta_click">{b("Réserver un appel", "Book a call")}</a>
+        <a href="{BOOKINGS}&amp;RefID=SITE_{l['fichier']}" target="_blank" rel="noopener noreferrer" class="adc-nav-cta" data-event="nav_cta_click">{b("Réserver un appel", "Book a call")}</a>
         <button type="button" class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
           <span class="hamburger-barre"></span><span class="hamburger-barre"></span><span class="hamburger-barre"></span>
         </button>
@@ -315,7 +316,7 @@ def page(l):
               f"Nous accompagnons les entrepreneurs et entreprises du Québec qui tiennent leur comptabilité dans {nom}. Nous travaillons directement dans votre fichier : vous gardez votre logiciel, vos données et votre accès.",
               f"We support Quebec entrepreneurs and businesses that keep their books in {nom}. We work directly in your file: you keep your software, your data and your access.")}</p>
           <div class="adc-hero__cta adc-anim" style="--d:.24s">
-            <a href="{BOOKINGS}" target="_blank" rel="noopener noreferrer" class="adc-btn" data-event="logiciel_cta_click">{b("Réserver un appel de 30 minutes", "Book a 30-minute call")}{FLECHE}</a>
+            <a href="{BOOKINGS}&amp;RefID=SITE_{l['fichier']}" target="_blank" rel="noopener noreferrer" class="adc-btn" data-event="logiciel_cta_click">{b("Réserver un appel de 30 minutes", "Book a 30-minute call")}{FLECHE}</a>
             <p class="adc-cta-note">{b("Sans frais · Sans engagement · Réponse en 24&nbsp;h ouvrables", "No charge · No commitment · Reply within 24 business hours")}</p>
           </div>
           <p class="adc-hero__ordre adc-anim" style="--d:.32s">{BOUCLIER}{b("Membre en règle de l'Ordre des CPA du Québec", "Member in good standing of the Ordre des CPA du Québec")}</p>
@@ -395,7 +396,7 @@ def page(l):
       <div class="adc-wrap">
         <div class="lg-fin__appel scroll-reveal">
           <h2>{b(f"Parlons de votre <em>fichier {nom}.</em>", f"Let's talk about <em>your {nom} file.</em>")}</h2>
-          <a href="{BOOKINGS}" target="_blank" rel="noopener noreferrer" class="adc-btn" data-event="logiciel_fin_cta_click">{b("Réserver un appel de 30 minutes", "Book a 30-minute call")}{FLECHE}</a>
+          <a href="{BOOKINGS}&amp;RefID=SITE_{l['fichier']}" target="_blank" rel="noopener noreferrer" class="adc-btn" data-event="logiciel_fin_cta_click">{b("Réserver un appel de 30 minutes", "Book a 30-minute call")}{FLECHE}</a>
         </div>
         <div class="lg-fin__autres">
           <p class="scroll-reveal">{b("Nous travaillons aussi avec", "We also work with")}</p>
