@@ -1,0 +1,54 @@
+# Détection de secrets et d'adresses internes. Ce dépôt est PUBLIC : un secret poussé est déjà exposé ;
+# ce flux le signale, il ne l'efface pas (révoquer le secret).
+# Repris d'adc-stack/gabarits/tests.yml. Aucun secret n'est fourni à ce flux.
+name: Sécurité
+
+on:
+  pull_request:
+  push:
+    branches: ['**']
+
+permissions:
+  contents: read
+
+jobs:
+  secrets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Aucun secret dans le dépôt ni dans son historique
+        env:
+          GITLEAKS_VERSION: "8.30.1"
+          GITLEAKS_SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+        run: |
+          curl -sSfL --retry 3 -o /tmp/gitleaks.tgz "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "${GITLEAKS_SHA256}  /tmp/gitleaks.tgz" | sha256sum -c -
+          tar -xzf /tmp/gitleaks.tgz -C /tmp gitleaks
+          /tmp/gitleaks dir . --no-banner --redact
+          /tmp/gitleaks git . --log-opts="--diff-merges=first-parent HEAD" --no-banner --redact
+      - name: Aucun nom d'hôte interne ni adresse privée
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          TETE: ${{ github.event.pull_request.head.sha }}
+        run: |
+          OCTET='[0-9]{1,3}'
+          INTERNE="[.]ts[.]net([^a-z0-9-]|\$)|(^|[^0-9.])(10[.]$OCTET|192[.]168|172[.](1[6-9]|2[0-9]|3[01])|100[.](6[4-9]|[7-9][0-9]|1[01][0-9]|12[0-7]))[.]$OCTET[.]$OCTET([^0-9]|\$)|fd7a:115c:a1e[0]:"
+          # Noms de fichiers seulement : le journal de ce flux est public.
+          code=0; git grep -laiE "$INTERNE" -- . || code=$?
+          if [ "$code" -ne 1 ]; then
+            echo "::error::Nom d'hôte interne ou adresse privée dans les fichiers ci-dessus (ou recherche en échec)"
+            exit 1
+          fi
+          # Sur une PR, chaque commit aussi : une adresse ajoutée puis retirée reste dans l'historique.
+          if [ -n "$BASE" ]; then
+            { git log --format=%B "$BASE..$TETE" | sed 's/^/+/'
+              git log --diff-merges=first-parent --text -p -U0 --format= "$BASE..$TETE"; } > /tmp/ajouts.txt
+            if grep -a '^+' /tmp/ajouts.txt | grep -aqiE "$INTERNE"; then
+              echo "::error::Nom d'hôte interne ou adresse privée dans un commit ou un message de la PR"
+              exit 1
+            fi
+          fi
