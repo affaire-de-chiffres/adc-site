@@ -171,6 +171,7 @@ def generer(page):
     en = remplacer_meta(en, r'<link rel="canonical"[^>]*>', url(page, True))
     en = re.sub(r'<meta name="keywords"[^>]*>\n?', "", en)
     en = chemins_en(en)
+    en = en.replace("RefID=SITE_", "RefID=SITE_en_")  # provenance des réservations, version anglaise à part
     en = donnees_en(en, page)
     en = en.replace("<!-- Page générée par scripts/pages_logiciels.py : modifier le script, pas ce fichier. -->",
                     "<!-- Page générée par scripts/generer_en.py : modifier la page française, puis relancer le script. -->")
