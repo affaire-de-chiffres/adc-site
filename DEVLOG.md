@@ -4,12 +4,11 @@ Build-by-build log of the SUPERPLAN execution. Newest entries on top.
 
 ---
 
-## 2026-12-23 — Provenance de chaque réservation et programme d'affiliation retiré (à approuver)
+## 2026-12-23 — Provenance de chaque réservation et programme d'affiliation retiré
 
 - **Provenance** : chaque lien Bookings du site porte un `RefID` qui nomme la page (`SITE_accueil`, `SITE_en_accueil`, `SITE_comptable-sage`, etc.), lu dans la colonne « Tracking data » de l'export Bookings. `rendez-vous.html` garde le code de l'annonce ou du lien (`utm_content`), sinon `SITE_rendez-vous`. Aucun témoin ni nouveau script.
 - **Politique** (accueil FR/EN, forfait Complet) : sections 2 et 3, la page ou le lien est joint à la réservation, et non seulement l'annonce.
-- **`devenir-affilie.html`** redirige vers l'accueil : la page annonçait encore une garantie du premier mois retirée le 14 décembre, une durée moyenne de fidélité des clients non démontrée, un formulaire inexistant et une politique périmée (Code de déontologie des CPA, art. 91), et une commission sans mentionner la divulgation écrite au client (art. 35).
-- **`affiliate.js`** retiré : il gardait un code de référence 90 jours dans le navigateur, avant tout accord.
+- **Programme d'affiliation retiré** (choix de Charles) : `devenir-affilie.html`, périmée, redirige vers l'accueil ; `affiliate.js` est supprimé, avec son événement GA4 `booking_click` (le `RefID` mesure les réservations), et `consentement.js` efface l'ancien code gardé dans le navigateur.
 
 ## 2026-12-21 — Pixel Meta activé sur la page des publicités, avec accord distinct
 
